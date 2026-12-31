@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   FINAL FANTASY XII: REVENANT WINGS — GALBANA SKY-CHART THEME
+   Dark: Sky-Night Lemurés Cerulean & Antique Auracite Brass
+   Light: Sunlit Lemurés Parchment & Deep Navy Cartography
+   All foreground/background pairs engineered >= 5.0:1 WCAG AA.
+   ============================================================================ */
+
+:root {
+  --surface-canvas: #f7f4ec;
+  --surface-card: #ffffff;
+  --surface-elevated: #efeae0;
+  --surface-topbar: rgba(247, 244, 236, 0.94);
+  --surface-hero: radial-gradient(circle at 12% 18%, rgba(3, 105, 161, 0.12), transparent 52%),
+    radial-gradient(circle at 88% 82%, rgba(154, 103, 0, 0.14), transparent 52%),
+    #ffffff;
+
+  --ink-primary: #111c2d;
+  --ink-secondary: #33455e;
+  --ink-muted: #51647d;
+
+  --border-subtle: #d5ccba;
+  --border-strong: #b6a88c;
+
+  --accent-auracite: #0369a1;
+  --accent-auracite-soft: rgba(3, 105, 161, 0.11);
+  --accent-auracite-border: rgba(3, 105, 161, 0.36);
+
+  --accent-brass: #784d00;
+  --accent-brass-soft: rgba(120, 77, 0, 0.11);
+  --accent-brass-border: rgba(120, 77, 0, 0.36);
+
+  --accent-emerald: #047857;
+  --accent-emerald-soft: rgba(4, 120, 87, 0.11);
+  --accent-emerald-border: rgba(4, 120, 87, 0.34);
+
+  --accent-danger: #b91c1c;
+  --accent-danger-soft: rgba(185, 28, 28, 0.1);
+  --accent-danger-border: rgba(185, 28, 28, 0.35);
+
+  --btn-primary-bg: linear-gradient(135deg, #0369a1, #0c4a6e);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #0369a1, #075985);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #ffffff;
+  --svg-node-stroke: #b6a88c;
+  --svg-label: #111c2d;
+  --svg-sub: #33455e;
+  --svg-title: #0369a1;
+}
+
+.dark {
+  --surface-canvas: #09111d;
+  --surface-card: #111c2d;
+  --surface-elevated: #17253a;
+  --surface-topbar: rgba(9, 17, 29, 0.94);
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(56, 189, 248, 0.16), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(230, 179, 77, 0.14), transparent 52%),
+    #111c2d;
+
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+
+  --border-subtle: #243650;
+  --border-strong: #374f72;
+
+  --accent-auracite: #38bdf8;
+  --accent-auracite-soft: rgba(56, 189, 248, 0.14);
+  --accent-auracite-border: rgba(56, 189, 248, 0.38);
+
+  --accent-brass: #e6b34d;
+  --accent-brass-soft: rgba(230, 179, 77, 0.14);
+  --accent-brass-border: rgba(230, 179, 77, 0.38);
+
+  --accent-emerald: #34d399;
+  --accent-emerald-soft: rgba(52, 211, 153, 0.14);
+  --accent-emerald-border: rgba(52, 211, 153, 0.36);
+
+  --accent-danger: #f87171;
+  --accent-danger-soft: rgba(248, 113, 113, 0.14);
+  --accent-danger-border: rgba(248, 113, 113, 0.42);
+
+  --btn-primary-bg: linear-gradient(135deg, #0369a1, #075985);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #0369a1, #075985);
+  --tab-active-text: #ffffff;
+
+  --svg-node-fill: #17253a;
+  --svg-node-stroke: #374f72;
+  --svg-label: #f1f5f9;
+  --svg-sub: #cbd5e1;
+  --svg-title: #e6b34d;
+}
+
+@layer base {
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent-brass);
+    outline-offset: 2px;
+  }
+}
+
+.rw-topbar {
+  background-color: var(--surface-topbar);
+}
+
+.rw-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.rw-hero {
+  background: var(--surface-hero);
+  border: 1px solid var(--border-strong);
+}
+
+.rw-icon-badge {
+  background: var(--accent-auracite-soft);
+  border: 1px solid var(--accent-auracite-border);
+  color: var(--accent-auracite);
+}
+
+.rw-skip-link {
+  background: #0369a1;
+  color: #ffffff;
+}
+
+.rw-input {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--ink-primary);
+}
+.rw-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.btn-primary {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--accent-auracite-border);
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+
+.btn-secondary {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+}
+.btn-secondary:hover {
+  border-color: var(--accent-brass);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-secondary);
+  border: 1px solid transparent;
+}
+.btn-ghost:hover {
+  background-color: var(--surface-elevated);
+  color: var(--ink-primary);
+}
+
+.tab-pill-active {
+  background: var(--tab-active-bg);
+  color: var(--tab-active-text);
+  border: 1px solid var(--accent-auracite-border);
+}
+
+.rw-badge-auracite {
+  background-color: var(--accent-auracite-soft);
+  border: 1px solid var(--accent-auracite-border);
+  color: var(--accent-auracite);
+}
+
+.rw-badge-brass {
+  background-color: var(--accent-brass-soft);
+  border: 1px solid var(--accent-brass-border);
+  color: var(--accent-brass);
+}
+
+.rw-badge-emerald {
+  background-color: var(--accent-emerald-soft);
+  border: 1px solid var(--accent-emerald-border);
+  color: var(--accent-emerald);
+}
+
+.rw-badge-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+
+.rw-callout-auracite {
+  background-color: var(--accent-auracite-soft);
+  border: 1px solid var(--accent-auracite-border);
+}
+
+.rw-callout-brass {
+  background-color: var(--accent-brass-soft);
+  border: 1px solid var(--accent-brass-border);
+}
+
+.rw-callout-emerald {
+  background-color: var(--accent-emerald-soft);
+  border: 1px solid var(--accent-emerald-border);
+}
+
+.rw-callout-danger {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+}
+
+.rw-btn-danger-soft {
+  background-color: var(--accent-danger-soft);
+  border: 1px solid var(--accent-danger-border);
+  color: var(--accent-danger);
+}
+
+.rw-btn-danger-solid {
+  background-color: #b91c1c;
+  color: #ffffff;
+  border: 1px solid #dc2626;
+}
+
+.rw-divider-row {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.modal-backdrop {
+  background-color: rgba(5, 10, 18, 0.76);
+  backdrop-filter: blur(4px);
+}
+
+.spoiler-chip {
+  background-color: var(--accent-brass-soft);
+  border: 1px dashed var(--accent-brass-border);
+  color: var(--accent-brass);
+}
+.spoiler-chip:hover {
+  background-color: var(--accent-auracite-soft);
+  border-color: var(--accent-auracite-border);
+  color: var(--accent-auracite);
+}
+
+.spoiler-revealed {
+  background-color: var(--accent-auracite-soft);
+  color: var(--ink-primary);
+}
+
+.rw-progress {
+  appearance: none;
+  border: none;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: var(--surface-elevated);
+}
+.rw-progress::-webkit-progress-bar {
+  background-color: var(--surface-elevated);
+  border-radius: 9999px;
+}
+.rw-progress::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--accent-auracite), var(--accent-brass));
+  border-radius: 9999px;
+}
+.rw-progress::-moz-progress-bar {
+  background: linear-gradient(90deg, var(--accent-auracite), var(--accent-brass));
+  border-radius: 9999px;
+}
+
+.svg-node-bg {
+  fill: var(--svg-node-fill);
+  stroke: var(--svg-node-stroke);
+}
+.svg-label {
+  fill: var(--svg-label);
+}
+.svg-sub {
+  fill: var(--svg-sub);
+}
+.svg-title {
+  fill: var(--svg-title);
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+}
+.svg-auracite-stroke {
+  stroke: var(--accent-auracite);
+}
+.svg-brass-stroke {
+  stroke: var(--accent-brass);
+}
+.svg-interactive-node:hover .svg-node-bg {
+  stroke: var(--accent-brass);
+  stroke-width: 2;
+}

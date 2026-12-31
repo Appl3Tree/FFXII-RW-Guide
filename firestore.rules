@@ -1,0 +1,72 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owns(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function validCheckedMap(checked) {
+      return checked is map
+        && checked.size() <= 2000
+        && checked.values().hasOnly([true])
+        && !checked.keys().hasAny(['__proto__', 'constructor', 'prototype']);
+    }
+
+    function validPreferences(prefs) {
+      return prefs is map
+        && prefs.keys().hasOnly(['theme', 'editionMode', 'guideMode', 'spoilerSafe'])
+        && prefs.theme in ['dark', 'light']
+        && prefs.editionMode in ['na-eu', 'jp-2007']
+        && prefs.guideMode in ['completionist', 'story']
+        && prefs.spoilerSafe is bool;
+    }
+
+    function validFf12RwDoc(data) {
+      return data is map
+        && data.keys().hasAll([
+          'schemaVersion',
+          'guideSlug',
+          'checked',
+          'preferences',
+          'notes',
+          'lastVisitedStopId',
+          'clientUpdatedAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'schemaVersion',
+          'guideSlug',
+          'checked',
+          'preferences',
+          'notes',
+          'lastVisitedStopId',
+          'clientUpdatedAt',
+          'updatedAt'
+        ])
+        && data.schemaVersion is int
+        && data.schemaVersion == 2
+        && data.guideSlug == 'ff12-rw'
+        && validCheckedMap(data.checked)
+        && validPreferences(data.preferences)
+        && data.notes is string
+        && data.notes.toUtf8().size() <= 16384
+        && data.lastVisitedStopId is string
+        && data.lastVisitedStopId.size() <= 64
+        && data.lastVisitedStopId.matches('^$|^[a-z0-9][a-z0-9_-]{0,63}$')
+        && data.clientUpdatedAt is int
+        && data.clientUpdatedAt >= 0
+        && data.clientUpdatedAt <= 8640000000000000
+        && data.updatedAt == request.time;
+    }
+
+    match /users/{userId}/guides/ff12-rw {
+      allow get, delete: if owns(userId);
+      allow create, update: if owns(userId) && validFf12RwDoc(request.resource.data);
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
