@@ -225,7 +225,13 @@ export function WalkthroughView({
               )}
 
               {edNote && (
-                <div className="rw-callout-auracite mt-3 rounded-xl px-3.5 py-2 text-xs text-[var(--ink-secondary)]">
+                <div
+                  className={
+                    stop.cutoffWarning
+                      ? 'mt-2.5 border-l-2 border-[var(--accent-auracite)] pl-3 py-0.5 text-xs text-[var(--ink-secondary)]'
+                      : 'rw-callout-auracite mt-3 rounded-xl px-3.5 py-2 text-xs text-[var(--ink-secondary)]'
+                  }
+                >
                   <strong className="font-mono uppercase text-[var(--accent-auracite)]">
                     {editionMode === 'na-eu' ? 'NA / EU Note: ' : 'JP 2007 Note: '}
                   </strong>
