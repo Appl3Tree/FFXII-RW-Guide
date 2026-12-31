@@ -627,7 +627,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
 export const COMBAT_MECHANICS: { title: string; detail: string }[] = [
   {
     title: 'Combat Triangle: Melee > Ranged > Flying > Melee',
-    detail: 'Melee beats Ranged, Ranged beats Flying, and Flying beats Melee. Healing units act as a ranged support subclass with no standard weapon attack. The game defines directional type advantage only — always match unit types before chasing elemental bonuses.',
+    detail: 'Melee beats Ranged, Ranged beats Flying, and Flying beats Melee. Healing units act as a ranged support subclass with no standard weapon attack. The game displays directional type advantage without a confirmed fixed stat multiplier — always match unit types before chasing elemental bonuses.',
   },
   {
     title: 'Elemental Weaknesses & Exceptions',

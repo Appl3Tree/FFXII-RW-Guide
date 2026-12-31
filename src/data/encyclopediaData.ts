@@ -193,7 +193,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     unitAndElement: 'Water · Melee (Rank III)',
     weakness: 'Lightning Flying units (Ramuh, Raiden, Llyud, Filo) — bring Fire too for Shiva-family adds!',
     keyAttacks: 'Barracuda Dive (tail cleave), Tidal Wave (wide forward Water blast)',
-    tactics: 'Loot Rime Wand and Ice Lance before finishing Leviathan. Clear Fire-weak Shivan/Ice Drake escorts first, then swarm Leviathan with Lightning flyers from the sides.',
+    tactics: 'Open the north and northwest chests before finishing Leviathan; the contents vary across guides. Clear Fire-weak Shivan/Ice Drake escorts first, then swarm Leviathan with Lightning flyers from the sides.',
   },
   {
     id: 'be-hashmal',
@@ -358,8 +358,8 @@ export const TOMAJ_SHOP_SECTIONS: TomajShopSection[] = [
     title: "Tomaj's Shop — Ch. 3 Opening Stock (After M11)",
     note: 'Remember: Cu Sith NEVER forges armor or accessories — buy status-immunity accessories here early!',
     items: [
-      { name: 'Sprint Shoes / Winged Boots (Vaan)', price: '800 / 1,600 gil', detail: 'Early movement speed upgrades for gate captures' },
-      { name: 'Gold Earrings (Filo)', price: '800 / 1,600 gil', detail: 'Stop immunity — mandatory keep for Shiva & Midlight Floor 10!' },
+      { name: 'Sprint Shoes / Winged Boots (Vaan)', price: '800 Gil (some guides list 1,600 — reported; not confirmed across all regions)', detail: 'Early movement speed upgrades for gate captures' },
+      { name: 'Gold Earrings (Filo)', price: '800 Gil (some guides list 1,600 — reported; not confirmed across all regions)', detail: 'Stop immunity — mandatory keep for Shiva & Midlight Floor 10!' },
       { name: 'Mythril Gloves (Llyud)', price: '1,600 gil', detail: 'Confuse immunity — mandatory keep for M65 & Midlight Floor 8!' },
       { name: 'Kenpogi / Kilimweave Shirt / Silk Robes / Mythril Vest / Amulet of Warding', price: '800 gil each', detail: 'Ch. 3 armor upgrades for the starting 5 leaders' },
     ],
