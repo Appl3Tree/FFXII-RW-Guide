@@ -24,12 +24,12 @@ export const CHAPTER_META: {
   { id: 'ch3', order: 3, label: 'Ch. 3: What Goes Up…', shortLabel: 'Ch. 3', location: 'Auralith & Noticeboard', storyMissions: 'M11–15 (+M46–49)' },
   { id: 'ch4', order: 4, label: 'Ch. 4: A Grand Hunt', shortLabel: 'Ch. 4', location: 'Yapih & Sky Saloon', storyMissions: 'M16–20 (+M50–53)', highlight: 'M53 MISSABLE!' },
   { id: 'ch5', order: 5, label: 'Ch. 5: Stranded', shortLabel: 'Ch. 5', location: 'Tswarra (No Airship)', storyMissions: 'M21–24' },
-  { id: 'ch6', order: 6, label: 'Ch. 6: Shadows of the Past', shortLabel: 'Ch. 6', location: 'Muruc Cahuac & Cutoff', storyMissions: 'M25–29 (+M54–59)', highlight: 'HARD CUTOFF: M53/55/59!' },
-  { id: 'ch7', order: 7, label: 'Ch. 7: World of Illusion', shortLabel: 'Ch. 7', location: 'Lesrekta (Anastasia)', storyMissions: 'M30–33', highlight: 'ANASTASIA SWORD' },
-  { id: 'ch8', order: 8, label: 'Ch. 8: Wings of Truth', shortLabel: 'Ch. 8', location: 'Feol Warren & Hunts', storyMissions: 'M34–39 (+M60–68)' },
-  { id: 'ch9', order: 9, label: 'Ch. 9: Keep of Forgotten Time', shortLabel: 'Ch. 9', location: 'Ivalice & Endgame Hunts', storyMissions: 'M40–43 (+M69–77)' },
-  { id: 'ch10', order: 10, label: 'Ch. 10: Revenant Wings', shortLabel: 'Ch. 10', location: 'Womb & Lv.99 Finale', storyMissions: 'M44–45 + Final (+M78–81)', highlight: '81/81 SECRET ENDING' },
-  { id: 'midlight', order: 11, label: 'Midlight’s Deep (10 Floors)', shortLabel: 'Midlight’s Deep', location: 'Well of Whispered Oaths', storyMissions: 'F1–F10 (NA/EU)', highlight: '[[SPOILER:F10 SUPERBOSS|YIAZMAT]] & +10 ANASTASIA', editionOnly: 'na-eu' },
+  { id: 'ch6', order: 6, label: 'Ch. 6: Stealing Eternity', shortLabel: 'Ch. 6', location: 'Arda, Skysea & Cutoff', storyMissions: 'M25–29 (+M54–62)', highlight: 'HARD CUTOFF: M53/55/59!' },
+  { id: 'ch7', order: 7, label: 'Ch. 7: Illusions Within', shortLabel: 'Ch. 7', location: 'Lesrekta (Anastasia)', storyMissions: 'M30–33', highlight: 'ANASTASIA SWORD' },
+  { id: 'ch8', order: 8, label: 'Ch. 8: Ivalice', shortLabel: 'Ch. 8', location: 'Ivalice, Feol Warren & Hunts', storyMissions: 'M34–39 (+M63–68)' },
+  { id: 'ch9', order: 9, label: 'Ch. 9: Thoughts Forgotten', shortLabel: 'Ch. 9', location: 'Keep of Forgotten Time', storyMissions: 'M40–43 (+M69–77)' },
+  { id: 'ch10', order: 10, label: 'Ch. 10: Wings Eternal', shortLabel: 'Ch. 10', location: 'Womb & Lv.99 Finale', storyMissions: 'M44–45 + Final (+M78–81)', highlight: '81/81 SECRET ENDING' },
+  { id: 'midlight', order: 11, label: 'Midlight’s Deep (10 Floors)', shortLabel: 'Midlight’s Deep', location: 'Well of Whispered Oaths', storyMissions: 'F1–F10 (NA/EU)', highlight: '[[SPOILER:F10 SUPERBOSS|YIAZMAT]] & ANASTASIA SCALING', editionOnly: 'na-eu' },
 ];
 
 export const EDITION_META: Record<

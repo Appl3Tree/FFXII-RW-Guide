@@ -53,7 +53,7 @@ export function CuSithQualityFormulaSchematic() {
             SPECIAL STORY SWORD — ANASTASIA (Ch. 7 Story Reward, NOT a Cu Sith Recipe)
           </text>
           <text x="481" y="156" textAnchor="middle" className="svg-sub" fontSize="10.6" fontFamily="JetBrains Mono, monospace">
-            Base 80 ATK / 40 M.ATK / 60 Spd → +10 All Stats &amp; +15 Speed per Midlight’s Deep Clear (cap 999, NA/EU only)
+            Base 80 ATK / 40 M.ATK / 60 AtkSpd (+15 Spd) → +10 All Upgradeable Stats per Midlight’s Deep Clear (cap 999, NA/EU)
           </text>
         </svg>
       </div>

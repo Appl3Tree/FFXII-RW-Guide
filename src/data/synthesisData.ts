@@ -96,15 +96,15 @@ export const RECIPE_BOOKS: RecipeBookEntry[] = [
     id: 'rb-14',
     name: 'Forbidden Grimoire',
     recipeCount: 6,
-    acquisition: 'Mission 72: Dalmascan Treasure (Ch. 9 Noticeboard, Dalmasca Estersand — 41+ Cu Sith forges)',
+    acquisition: 'Mission 72: Dalmascan Treasure (Ch. 9 Noticeboard, Dalmasca Estersand — 41+ distinct Cu Sith forges in NA/EU; 55+ in JP)',
     notableForges: 'Nirvana (Penelo), Polaris (Balthier), Resonator (Filo), Holy Lance (Llyud), Caldera (Ashe), Save the Queen (Basch)',
   },
   {
     id: 'rb-15',
     name: 'Everburn Essentials',
     recipeCount: 5,
-    acquisition: 'Mission 56: Stroke of Luck (Ch. 6 Noticeboard, Underfane of Huin Qul — 12–14+ Cu Sith forges)',
-    notableForges: 'Pyroblade (Vaan), Pyroscepter (Penelo), Pyrowand (Kytes), Pyroglide (Filo), Pyrolance (Llyud)',
+    acquisition: 'Mission 56: Stroke of Luck (Ch. 6 Noticeboard, Underfane of Huin Qul — 11–12+ distinct Cu Sith forges in NA/EU; 14 in JP)',
+    notableForges: 'Pyroblade (Vaan: Everburn+Braided Twine+Fire Shard), Pyroscepter (Penelo: Everburn+Smooth Wood×2), Pyrowand (Kytes: Everburn+Solid Carapace+Fire Shard), Pyroglide (Filo: Everburn+Lustrous Metal+Fire Shard), Pyrolance (Llyud: Everburn+Smooth Wood+Fire Shard)',
   },
 ];
 
@@ -170,7 +170,7 @@ export const TOP_FORGE_RECIPES: TopForgeRecipe[] = [
     weapon: 'Polaris (or Regulus)',
     book: 'Forbidden Grimoire (rb-14) / Anvil of Earth (rb-13)',
     highIngredients: 'Polaris: Zodiac Ore + Dragon Whisker + Demon Drink · Regulus: Pure Gold + Ruby + Earth Gem',
-    statsNote: 'High-grade Polaris/Regulus hits 110/65 for non-Water matchups where M77’s Fomalhaut faces Water resistance.',
+    statsNote: 'High-grade Polaris/Regulus hits 110/65 for non-Water matchups where M77’s Formalhaut (Fomalhaut) faces Water resistance.',
   },
   {
     id: 'forge-fran-raijoudou',
@@ -204,10 +204,10 @@ export const ANASTASIA_SCALING: {
   perRunBonus: string;
   capNote: string;
 } = {
-  baseStats: '80 ATK / 40 M.ATK / 60 Attack Speed · Speed +15 (NOT a Cu Sith recipe!)',
-  acquisition: "Story weapon automatically granted to Vaan after clearing Chapter 7's World of Illusion events (Mission 32: Where the Heart Lies).",
-  perRunBonus: "In NA / EU releases, every complete Midlight's Deep run (defeating [[SPOILER:Midlight's Deep Final Boss|Yiazmat]] on Floor 10) permanently adds +10 to all boostable stats and +15 Speed.",
-  capNote: 'Boostable displayed stats cap at 999 across repeated Midlight’s Deep clears; base Attack Speed remains fixed at 60. Unavailable to upgrade in the JP 2007 original.',
+  baseStats: '80 ATK / 40 M.ATK / 60 Attack Speed · Speed +15, +0 other stats (NOT a Cu Sith recipe!)',
+  acquisition: "Story weapon automatically granted to Vaan after clearing Chapter 7's World of Illusion events (Mission 32 / 7-3: Where the Heart Lies).",
+  perRunBonus: "In NA / EU releases, every complete Midlight's Deep run (defeating [[SPOILER:Midlight's Deep Final Boss|Yiazmat]] on Floor 10) permanently adds +10 to Weapon ATK, Weapon M.ATK, Strength, Magick, Stamina, Mind, and Speed (Attack Speed stays 60).",
+  capNote: '10 clears reach 180 ATK (+100 added), 12 clears reach 200 displayed ATK, and 20 clears add +200 ATK (early GameFAQs guides mistakenly cited 10 clears / +200 ATK as a cap). Measured DS hardware testing proves every upgradeable stat caps at 999 (~92 clears for 999 ATK; 100 clears for +999 bonuses). Unavailable to upgrade in JP 2007.',
 };
 
 export const MATERIAL_FARM_ROUTES: MaterialFarmRoute[] = [

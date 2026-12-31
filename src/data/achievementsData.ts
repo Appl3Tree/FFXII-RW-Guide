@@ -78,8 +78,8 @@ export const SKY_SALOON_MEMENTOS: MementoEntry[] = [
     category: 'Crests',
     title: 'Clan Leader',
     mementoName: 'Bronze Crest',
-    requirement: 'Start adventure (early mission progression)',
-    tip: 'Automatically awarded when you speak with Filo after opening the Sky Saloon in Chapter 4.',
+    requirement: 'Reach 10% mission completion (~9 / 81 missions — already met when Sky Saloon opens in Ch. 4)',
+    tip: 'Awarded as soon as you speak with Filo in the Sky Saloon in Chapter 4 (by Ch. 4 you have already cleared 15+ missions, well past 10%).',
   },
   {
     id: 'mem-11',
@@ -110,9 +110,9 @@ export const SKY_SALOON_MEMENTOS: MementoEntry[] = [
     category: 'Crests',
     title: 'Revenant Slayer',
     mementoName: 'Empyreal Crest',
-    requirement: 'Reach 100% mission completion (all 81 / 81 numbered missions: M01–45 + M46–81)',
+    requirement: 'Reach 100% mission completion (all 81 / 81 numbered missions: M01–45 + M46–81; JP literal: Supreme Heavenly Crest / Revenant Dreamer; JP guide also describes Bronze Crest at 10% missions)',
     missable: true,
-    tip: "PERMANENTLY MISSABLE via M53, M55, and M59! Clear all three before Mission 6-5 (M29), then after clearing M44–45 in Ch. 10 exit to the Galbana to claim the Empyreal Crest before facing the Lv. 99 Final Battle.",
+    tip: 'PERMANENTLY MISSABLE via M53, M55, and M59! Clear all three before Mission 6-4/6-5, then after clearing M44–45 in Ch. 10 return to the Galbana to claim the Empyreal Crest before facing the Lv. 99 Final Battle (Midlight’s Deep is not required).',
   },
 ];
 

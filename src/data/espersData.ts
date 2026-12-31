@@ -10,7 +10,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Zantetsuken — sweeps surrounding foes for heavy Non-Elemental damage with knockback',
-    unlockNote: 'Complete Mission 24 (Ch. 5-4: The Dance vs. [[SPOILER:Ch. 5 Guest / Yarhi|Velis]]), then form the Ring pact',
+    unlockNote: 'Clear Mission 24 (Ch. 5-4: The Dance vs. [[SPOILER:Ch. 5 Guest / Yarhi|Velis]]); Ring node sits at far-right connected ONLY to Hashmal (M62) and Mateus (M28), so pact completes in Ch. 6 (3 Auracite)',
     tacticalNote: 'Reliable neutral melee anchor with zero elemental weaknesses; aim Zantetsuken into clustered ranged enemies.',
   },
   {
@@ -22,7 +22,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 22,
     abilities: 'Slice Thrice (3-hit melee combo); Masamune (heavy strike ignoring physical Defense)',
-    unlockNote: 'Defeat in Mission 81 (Ch. 10: Battle on the Big Bridge)',
+    unlockNote: 'Defeat in Mission 81 (Ch. 10: Battle on the Big Bridge), then unlock on the bottom spur directly below Ultima (3 Auracite)',
     tacticalNote: 'Top single-target melee duelist against high-Defense bosses thanks to Defense-ignoring Masamune.',
   },
   {
@@ -34,7 +34,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 25,
     abilities: 'Holy (single-target); Holyja (heavy small-area Holy damage — offensive caster, not a healer)',
-    unlockNote: 'Defeat in Mission 74 (Ch. 9: Dance of the Dead) — also unlocks Basch’s Apocalypse Shield',
+    unlockNote: 'Defeat in Mission 74 (Ch. 9: Dance of the Dead; mandatory Basch → Apocalypse Shield), then unlock via Chaos or Exodus (3 Auracite)',
     tacticalNote: 'Neutral Ring section with Holy-element attacks; excels against undead waves and flying leaders.',
   },
   {
@@ -45,8 +45,8 @@ export const RANK3_ESPERS: EsperEntry[] = [
     unitType: 'Ranged',
     auraciteCost: 3,
     affinity: 30,
-    abilities: 'Graviga (area damage based on current HP); Last Eclipse (massive area nuke)',
-    unlockNote: 'Defeat in Mission 80 (Ch. 10: Keeper of Precepts)',
+    abilities: 'Graviga (area damage based on current HP); Final Eclipse (massive area nuke)',
+    unlockNote: 'Defeat in Mission 80 (Ch. 10: Keeper of Precepts), then unlock on the top spur directly above Zalera (3 Auracite)',
     tacticalNote: 'Highest Affinity cost in the game (30), so capture extra Summoning Gates first; shreds high-HP endgame waves.',
   },
   {
@@ -58,7 +58,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 25,
     abilities: 'Bahamut Claw (frontal AoE); Megaflare (heavy area damage + Disable)',
-    unlockNote: 'Defeat in Mission 79 (Ch. 10: Wings of Midnight, after the Rank III gauntlet)',
+    unlockNote: 'Defeat in Mission 79 (Ch. 10: Wings of Midnight), then unlock at far-left adjacent to Belias and Shemhazai (3 Auracite)',
     tacticalNote: 'Premier neutral flying Rank III; Megaflare Disable locks down dangerous enemy melee formations.',
   },
   {
@@ -70,7 +70,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Burning Strike (two-hit Fire attack); Hellfire (area Fire + Slow)',
-    unlockNote: 'Standard Ring of Pacts progression along the Fire branch (3 Auracite)',
+    unlockNote: 'Ring of Pacts Fire branch: Alraune → Bomb → Salamander → Djinn → Lamia → Wyvern → Ifrit (3 Auracite; no boss gate)',
     tacticalNote: 'Strong early Rank III melee bruiser against Earth foes and Fire-weak Shiva-family units; keep away from Water casters.',
   },
   {
@@ -82,7 +82,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Painflare (heavy single Fire); Firaja (wide Fire area nuke)',
-    unlockNote: 'Defeat story boss in Mission 20 (Ch. 4-5: Rite of Despair) — unlocks Vaan’s Pyroclasm',
+    unlockNote: 'Defeat in Mission 20 (Ch. 4-5: Rite of Despair → Vaan’s Pyroclasm), then unlock via Ifrit (or Bahamut) on the Fire branch (3 Auracite)',
     tacticalNote: 'Receives 50% Fire / 125% Water damage. Devastating anti-flying Fire artillery against Exodus and Earth flying waves.',
   },
   {
@@ -94,7 +94,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Quadrastrike (four hits); Flare (heavy single-target Non-Elemental damage despite Fire nature)',
-    unlockNote: 'Defeat story boss in Mission 39 (Ch. 8-4: Wayward Soul) — unlocks Kytes’s Nature’s Wrath',
+    unlockNote: 'Defeat in Mission 39 (Ch. 8 finale: Wayward Soul → Kytes’s Nature’s Wrath), then unlock via Ifrit (or Zalera) at top-left (3 Auracite)',
     tacticalNote: 'Key exception: Chaos sits on the Fire branch (Water weak) yet Flare deals Non-Elemental damage, bypassing Fire resistances.',
   },
   {
@@ -106,7 +106,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Barracuda Dive (surrounding tail AoE); Tidal Wave (wide forward Water wave)',
-    unlockNote: 'Standard Ring of Pacts progression along the Water branch (3 Auracite)',
+    unlockNote: 'Ring of Pacts Water branch: Sylph → Aquarius → Sahagin → Siren → Cúchulainn → Shiva → Leviathan (3 Auracite; JP opens after M28 / 6-4, Western guides also pair with M58)',
     tacticalNote: 'Midlight’s Deep MVP — huge HP/Stamina/Mind and sweeping Tidal Wave; watch out for Lightning foes and Siren Stop.',
   },
   {
@@ -118,7 +118,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Triple Slap (3 hits); Diamond Dust (wide Water area + Stop)',
-    unlockNote: 'Defeat story boss in Mission 14 (Ch. 3-4: Judge of Wings), then form the Ring pact',
+    unlockNote: 'Defeat in Mission 14 (Ch. 3-4: Judge of Wings), then unlock via Cúchulainn along Sylph → Aquarius → Sahagin → Siren → Cúchulainn (3 Auracite)',
     tacticalNote: 'Elemental exception: weak to Fire (not Lightning)! Diamond Dust Stop provides unmatched mid-game crowd control.',
   },
   {
@@ -130,7 +130,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 22,
     abilities: 'Briny Cannonade (single ranged blast); Tsunami (heavy Water line attack)',
-    unlockNote: 'Defeat in Mission 77 (Ch. 9: Darkening Clouds Gather) — unlocks Ashe’s Empyrean’s Edict',
+    unlockNote: 'Defeat in Mission 77 (Ch. 9: Darkening Clouds Gather; mandatory Ashe → Empyrean’s Edict), then unlock on the lower-right spur off Leviathan (3 Auracite)',
     tacticalNote: 'Costs 22 Affinity (not 20). Line up Tsunami along bridges and chokepoints to obliterate Fire flying waves.',
   },
   {
@@ -142,7 +142,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Flash-Freeze (line spear); Blizzaja (heavy Water area attack)',
-    unlockNote: 'Defeat story boss in Mission 28 (Ch. 6-4: Audience at the Auralith) — unlocks Filo’s Wind Soul',
+    unlockNote: 'Defeat in Mission 28 (Ch. 6-4: Audience at the Auralith → Filo’s Wind Soul), then unlock via Leviathan (or Odin) on the Water branch (3 Auracite)',
     tacticalNote: 'Dominates melee Fire squads like Balasas and Ifrit; keep shielded from Lightning ranged units.',
   },
   {
@@ -154,7 +154,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Soul Purge (Lightning line); Thundaja (heavy area Lightning)',
-    unlockNote: 'Defeat in Mission 67 (Ch. 8: Echo of Thunder) — unlocks Balthier’s Element of Treachery',
+    unlockNote: 'Defeat in Mission 67 (Ch. 8: Echo of Thunder; mandatory Balthier → Element of Treachery), then unlock via Tiamat (or Bahamut) on the Lightning branch (3 Auracite)',
     tacticalNote: 'Premier anti-Water melee finisher; excels against Famfrit, Leviathan, and ranged Water formations.',
   },
   {
@@ -166,7 +166,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Plasma Storm (broad forward Lightning breath); Mighty Guard (raises allied Defense & Magick Defense)',
-    unlockNote: 'Standard Ring of Pacts progression along the Lightning branch (3 Auracite)',
+    unlockNote: 'Ring of Pacts Lightning branch: Garchimacera → Quetzalcoatl → Remora → Ixion → Sagittarius → Ramuh → Tiamat (3 Auracite; no boss gate)',
     tacticalNote: 'Takes 75% Lightning / 125% Earth damage. Highest Strength/Stamina tier with low HP — pair with Mighty Guard and healers.',
   },
   {
@@ -178,7 +178,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Judgment Storm (staff strike); Judgment Bolt (area Lightning + Silence)',
-    unlockNote: 'Standard Ring of Pacts progression along the Lightning branch (3 Auracite)',
+    unlockNote: 'Ring of Pacts Lightning branch: Garchimacera → Quetzalcoatl → Remora → Ixion → Sagittarius → Ramuh (or via Ultima; 3 Auracite, no boss gate)',
     tacticalNote: 'Fast flying caster killer; Judgment Bolt Silence shuts down enemy healers and mages.',
   },
   {
@@ -190,7 +190,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Landslide (melee impact); Gaia’s Wrath (Earth area + Immobilize)',
-    unlockNote: 'Standard Ring of Pacts progression along the Earth branch (3 Auracite)',
+    unlockNote: 'Ring of Pacts Earth branch: Alraune → Cactoid → Goblin → Gnoam → Golem → Cu Sith → Titan (3 Auracite; no boss gate)',
     tacticalNote: 'High-durability Earth bruiser that pins Lightning ranged packs in place with Immobilize.',
   },
   {
@@ -202,7 +202,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Roxxor (area earth impact); Stoneja (heavy Earth area nuke)',
-    unlockNote: 'Defeat in Mission 62 (Ch. 6: Rumble in the Jungle) — unlocks Llyud’s Fanfare',
+    unlockNote: 'Defeat in Mission 62 (Ch. 6: Rumble in the Jungle; mandatory Llyud → Fanfare), then unlock via Titan (or Odin) on the Earth branch (3 Auracite)',
     tacticalNote: 'Heavy Earth artillery rivaling Tiamat in Strength/Stamina with superior HP; obliterates Ramuh, Raiden, and Lightning flyers.',
   },
   {
@@ -214,7 +214,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Judgment (surrounding root AoE); Meteor (heavy large-area damage)',
-    unlockNote: 'Defeat in Mission 68 (Ch. 8: Destiny in the Stars) — unlocks Fran’s Gaze of the Void',
+    unlockNote: 'Defeat in Mission 68 (Ch. 8: Destiny in the Stars; mandatory Fran → Gaze of the Void), then unlock via Titan (or Zalera) at top-right (3 Auracite)',
     tacticalNote: 'Massive wide-area damage against melee Lightning threats like Ixion and Shemhazai; keep out of ranged Fire.',
   },
   {
@@ -226,7 +226,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Revitalize (single-target heal + debuff removal); Eschaton (heavy damaging line attack)',
-    unlockNote: 'Defeat in Mission 57 (Ch. 6: Otherworldly Beauty) — unlocks Penelo’s Dance of Rapture',
+    unlockNote: 'Defeat in Mission 57 (Ch. 6: Otherworldly Beauty; mandatory Penelo → Dance of Rapture), then unlock at bottom-center via Shiva or Ramuh (3 Auracite)',
     tacticalNote: 'Only Healing-branch Esper with an offensive nuke (Eschaton); destroys undead in M74 while cleansing and healing allies.',
   },
 ];
@@ -242,7 +242,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 1,
     affinity: 10,
     abilities: 'Headbutt (single-target neutral melee strike)',
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (1 Auracite)',
+    unlockNote: 'Starting inner-ring Esper (unlocked automatically after Mission 08; connects to Bomb, Cactoid, Sylph, and Garchimacera)',
     tacticalNote: 'Sturdy early neutral melee filler with no elemental weaknesses.',
   },
   {
@@ -254,7 +254,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 1,
     affinity: 10,
     abilities: 'Choco Beak (fast single-target neutral melee attack)',
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (1 Auracite)',
+    unlockNote: 'Ring of Pacts — bridge node between Ramih (Lightning) and Shivan (Water) (1 Auracite)',
     tacticalNote: 'Fastest Rank I melee runner — an all-Chocobo swarm clears Midlight’s Deep Floor 3 (War-Chief) in seconds.',
   },
   {
@@ -266,8 +266,8 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 1,
     affinity: 11,
     abilities: 'Aero (single-target neutral ranged magick)',
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (1 Auracite)',
-    tacticalNote: 'Safe early anti-flying ranged unit with zero elemental liabilities; key in Ch. 1 M06.',
+    unlockNote: 'Starting inner-ring Esper (unlocked automatically after Mission 08; connects to Alraune, White Hare, and Aquarius)',
+    tacticalNote: 'Safe early anti-flying ranged unit with zero elemental liabilities; key in Ch. 1 M03–05.',
   },
   {
     id: 'esp-garchimacera',
@@ -278,7 +278,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 1,
     affinity: 10,
     abilities: 'Bite (single-target neutral flying attack)',
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (1 Auracite)',
+    unlockNote: 'Starting inner-ring Esper (unlocked automatically after Mission 08; connects to Alraune, White Hare, and Quetzalcoatl)',
     tacticalNote: 'Reliable neutral flying counter against early melee threats like Ba’Gamnan and Goblins.',
   },
   {
@@ -290,7 +290,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 2,
     affinity: 14,
     abilities: "Chef's Knife (lowers target Defense); Everyone's Grudge",
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (2 Auracite)',
+    unlockNote: 'Ring of Pacts — left bridge node between Lamia (Fire) and Raiden (Lightning) (2 Auracite)',
     tacticalNote: 'Armor-shredding melee specialist that softens tough ranged targets and bosses.',
   },
   {
@@ -302,7 +302,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 2,
     affinity: 18,
     abilities: 'Nightmare (damage + Sleep); Gravity (% HP damage)',
-    unlockNote: 'Ring of Pacts — Non-Elemental branch (2 Auracite)',
+    unlockNote: 'Ring of Pacts — right bridge node between Golem (Earth) and Shivar (Water) (2 Auracite)',
     tacticalNote: 'High-cost Rank II flyer that shuts down priority foes with Sleep and chunks high-HP targets.',
   },
   // Fire (3 Rank I + 3 Rank II)
@@ -607,7 +607,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 1,
     affinity: 12,
     abilities: 'Cure (single-target ally heal)',
-    unlockNote: 'Ring of Pacts — Healing branch (1 Auracite)',
+    unlockNote: 'Ring of Pacts — inner Healing node adjacent to Sylph and Garchimacera (1 Auracite)',
     tacticalNote: 'Low-cost pocket healer; stacking 4 White Hares behind Leviathan is the standard Midlight Floor 10 sustain shell.',
   },
   {
@@ -619,7 +619,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     auraciteCost: 2,
     affinity: 16,
     abilities: 'Cure + area-of-effect party heal',
-    unlockNote: 'Ring of Pacts — Healing branch (2 Auracite)',
+    unlockNote: 'Ring of Pacts — upper Healing bridge between Balasa (Fire) and Atomos (Earth) (2 Auracite)',
     tacticalNote: 'Essential on 0-gate endurance floors (Midlight F2 & F9) where tight party formations maximize AoE healing.',
   },
 ];
@@ -638,8 +638,8 @@ export const COMBAT_MECHANICS: { title: string; detail: string }[] = [
     detail: 'Only Group Leaders can capture neutral/red Summoning Gates (more leaders capture faster), and each friendly blue gate adds +10 max Affinity. KO’d or dismissed Espers do NOT auto-respawn: their Affinity enters a red recovery delay before you manually re-summon from a friendly gate. Only one Rank III Esper can be active at a time, and Rank IIIs never spawn in opening groups.',
   },
   {
-    title: 'Fortify Espers (AP Costs 1 / 2 / 3 / 4 / 5)',
-    detail: 'Unlocked after Mission 14 (Ch. 3-4). AP accumulates over time in battle; spending AP at a friendly gate permanently raises an entire Esper species by +1 level for that battle (up to +5 levels, costing 1, 2, 3, 4, then 5 AP).',
+    title: 'Esper Troupe Slots & Fortify Espers (AP Costs 1 / 2 / 3 / 4 / 5)',
+    detail: 'Your 5-slot Esper Troupe starts as five Rank I slots; pacting your 1st and 3rd Rank II Espers upgrades three slots to Rank II, and your 1st Rank III Esper sets the final cap of 2× Rank I, 2× Rank II, and 1× Rank III. Fortify Espers unlocks in Mission 15 (after M14) and spends 1→2→3→4→5 Astral Power (AP) at a blue gate to raise all allied Espers by +1 level per tier (up to +5) for that battle.',
   },
   {
     title: 'Group Leaders, Gambits & Quickenings',

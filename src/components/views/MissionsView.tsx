@@ -175,7 +175,7 @@ export function MissionsView({
                     </div>
                   </div>
                   <p className="font-mono text-[10.5px] text-[var(--accent-auracite)]">
-                    {m.location} · Prereq: {m.prerequisite}
+                    <SpoilerText text={m.location} spoilerSafe={spoilerSafe} /> · Prereq: {m.prerequisite}
                   </p>
                   {m.cutoffNote && (
                     <p className="font-semibold text-[var(--accent-danger)]">{m.cutoffNote}</p>

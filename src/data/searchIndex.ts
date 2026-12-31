@@ -267,7 +267,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           tab: 'synthesis',
           targetId: 'anastasia-scaling',
           rawTitle: 'Anastasia (Vaan Scaling Story Sword)',
-          rawSubtitle: '80/40 base · +10 all stats & +15 Speed per Midlight’s Deep clear (cap 999)',
+          rawSubtitle: '80/40 base, Speed +15 · +10 all upgradeable stats per Midlight’s Deep clear (cap 999)',
           badge: 'Anastasia',
           rawKeywords: `anastasia vaan sword ${synthMod.ANASTASIA_SCALING.baseStats} ${synthMod.ANASTASIA_SCALING.acquisition} ${synthMod.ANASTASIA_SCALING.perRunBonus} ${synthMod.ANASTASIA_SCALING.capNote}`,
         }),
