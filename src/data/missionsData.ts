@@ -279,7 +279,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Shadow of Paharo (Tormelados)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: "12,000 Gil base (some guides list 15,000 — not confirmed across all regions), Sagittarius (Fran's best weapon), Diamond Ring (Balthier's best range accessory), Auracite ×2",
+    rewards: "12,000 Gil (base), Sagittarius (Fran's best weapon), Diamond Ring (Balthier's best range accessory), Auracite ×2",
     tip: "Mandatory leader: Balthier. Final rematch with Ba'Gamnan (Disable-immune, Fire-resistant). Capture the left Goblin gate first, drop ranged Gijuk → Bwagi/Rinok, use Ground vs. Ramuh and Water vs. Lamias, then focus flying/Water damage onto Ba'Gamnan.",
   },
   {

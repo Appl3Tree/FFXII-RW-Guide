@@ -358,8 +358,9 @@ export const TOMAJ_SHOP_SECTIONS: TomajShopSection[] = [
     title: "Tomaj's Shop — Ch. 3 Opening Stock (After M11)",
     note: 'Remember: Cu Sith NEVER forges armor or accessories — buy status-immunity accessories here early!',
     items: [
-      { name: 'Sprint Shoes / Winged Boots (Vaan)', price: '800 Gil (some guides list 1,600 — reported; not confirmed across all regions)', detail: 'Early movement speed upgrades for gate captures' },
-      { name: 'Gold Earrings (Filo)', price: '800 Gil (some guides list 1,600 — reported; not confirmed across all regions)', detail: 'Stop immunity — mandatory keep for Shiva & Midlight Floor 10!' },
+      { name: 'Sprint Shoes (Vaan)', price: 'Check the shop', detail: 'You get a pair in Mission 7. The shop shows Sold Out if you already own them.' },
+      { name: 'Winged Boots (Vaan)', price: '1,600 Gil', detail: 'Helps Vaan reach Summoning Gates faster.' },
+      { name: 'Gold Earrings (Filo)', price: '1,600 Gil', detail: 'Protects Filo’s group from Stop. Useful against Shiva and on Midlight’s Deep Floor 10.' },
       { name: 'Mythril Gloves (Llyud)', price: '1,600 gil', detail: 'Confuse immunity — mandatory keep for M65 & Midlight Floor 8!' },
       { name: 'Kenpogi / Kilimweave Shirt / Silk Robes / Mythril Vest / Amulet of Warding', price: '800 gil each', detail: 'Ch. 3 armor upgrades for the starting 5 leaders' },
     ],
