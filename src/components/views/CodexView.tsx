@@ -78,7 +78,7 @@ export function CodexView({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-              On-Demand Reference Encyclopedia
+              Enemies &amp; Equipment
             </p>
             <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
               Bestiary ({BESTIARY_ENTRIES.length} Bosses &amp; Foes) &amp; Tomaj Sky Saloon Shop

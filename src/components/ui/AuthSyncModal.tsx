@@ -9,6 +9,7 @@ import {
   signInWithGoogle,
   signOutUser,
 } from '../../lib/firebase';
+import { SYNC_STATUS_COPY } from '../../data/guideMeta';
 import type { SyncStatus } from '../../types/guide';
 
 interface AuthSyncModalProps {
@@ -152,10 +153,10 @@ export function AuthSyncModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-              FF-Guides Suite Cloud Sync
+              Cloud Account
             </p>
             <h2 id="auth-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              {user ? 'Cloud Sync Active' : 'Sign In to Sync Progress'}
+              {user ? 'Manage Your Cloud Account' : 'Sign In to Save Across Devices'}
             </h2>
           </div>
           <button
@@ -171,11 +172,10 @@ export function AuthSyncModal({
 
         {!isFirebaseConfigured ? (
           <div className="mt-4 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs text-[var(--ink-secondary)]">
-            <p className="font-semibold text-[var(--ink-primary)]">Local-Only Offline Mode</p>
+            <p className="font-semibold text-[var(--ink-primary)]">Saved on This Device</p>
             <p className="mt-1">
-              Firebase credentials are not configured in this build. All checklist progress,
-              Edition Lens settings, and Airship Log notes are saved safely in your browser and can
-              be backed up via JSON Export/Import.
+              Cloud accounts aren’t available here. Your checklist, settings, and notes are saved on
+              this device. To keep a copy, open the Airship Log and choose Save Backup File.
             </p>
           </div>
         ) : user ? (
@@ -183,18 +183,13 @@ export function AuthSyncModal({
             <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4 text-xs">
               <p className="text-[var(--ink-muted)]">Signed in as</p>
               <p className="mt-0.5 font-mono text-sm font-semibold text-[var(--ink-primary)]">
-                {user.email ?? user.displayName ?? 'Authenticated Account'}
+                {user.email ?? user.displayName ?? 'Cloud Account'}
               </p>
-              <p className="mt-2 text-[var(--ink-secondary)]">
-                Sync Status: <strong className="uppercase">{syncStatus}</strong>
-              </p>
-              <p className="mt-1 text-[11px] text-[var(--ink-muted)]">
-                Path: <code>/users/&#123;uid&#125;/guides/ff12-rw</code>
-              </p>
+              {!syncError && <p className="mt-2 text-[var(--ink-secondary)]">{SYNC_STATUS_COPY[syncStatus]}</p>}
             </div>
             {syncError && (
               <p role="alert" className="rw-callout-danger rounded-lg px-3 py-2 text-xs text-[var(--accent-danger)]">
-                {syncError}
+                {SYNC_STATUS_COPY.error}
               </p>
             )}
             <button
@@ -309,7 +304,7 @@ export function AuthSyncModal({
                   : mode === 'signin'
                     ? 'Sign In & Sync'
                     : mode === 'signup'
-                      ? 'Create Synced Account'
+                      ? 'Create Account'
                       : 'Send Password Reset Email'}
               </button>
             </form>

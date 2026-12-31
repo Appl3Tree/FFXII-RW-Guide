@@ -59,11 +59,10 @@ export function HubView({
               Final Fantasy XII: Revenant Wings
             </h1>
             <p className="text-sm leading-relaxed text-[var(--ink-secondary)] md:text-base">
-              Definitive Nintendo DS 100% guide across <strong>Prologue–Ch. 10</strong>, all{' '}
-              <strong>81 Numbered Missions</strong> (+ Final Battle = 82) with the{' '}
-              <strong>Ch. 6-5 Hard Cutoff</strong> (M53 / M55 / M59), the{' '}
-              <strong>51-Esper Ring of Pacts</strong>, <strong>15 Cu Sith Recipe Books</strong>,{' '}
-              <strong>Midlight&apos;s Deep</strong> (NA/EU), and <strong>74 RetroAchievements</strong>.
+              A complete Nintendo DS guide from the prologue to the final battle. Find all{' '}
+              <strong>81 numbered missions</strong>, <strong>51 Espers</strong>,{' '}
+              <strong>15 Recipe Books</strong>, and <strong>74 RetroAchievements</strong>, plus the
+              Chapter 10 bonus dungeon in the North American and European releases.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <button
@@ -82,7 +81,7 @@ export function HubView({
                 onClick={() => onNavigate('missions')}
                 className="btn-secondary rounded-xl px-4 py-2.5 text-xs font-semibold sm:text-sm"
               >
-                81 Missions &amp; Ch. 6-5 Cutoffs
+                Missions &amp; Missables
               </button>
               <button
                 type="button"
@@ -110,17 +109,17 @@ export function HubView({
               className="rw-progress mt-2.5 h-2.5 w-full"
             />
             <p className="mt-2 font-mono text-xs text-[var(--ink-secondary)]">
-              {progress.completed} / {progress.total} tracked milestones
+              {progress.completed} / {progress.total} checklist items
             </p>
             <div className="mt-4 grid grid-cols-2 gap-2 border-t border-[var(--border-subtle)] pt-3 text-xs">
               <div>
-                <p className="text-[var(--ink-muted)]">Missable Cutoffs</p>
+                <p className="text-[var(--ink-muted)]">Missable Missions</p>
                 <p className="font-mono font-bold text-[var(--accent-danger)]">
                   {progress.missablesCompleted}/{progress.missablesTotal}
                 </p>
               </div>
               <div>
-                <p className="text-[var(--ink-muted)]">100% Ending Gates</p>
+                <p className="text-[var(--ink-muted)]">Secret Ending Checklist</p>
                 <p className="font-mono font-bold text-[var(--accent-emerald)]">
                   {gatesDone}/{gates.length}
                 </p>
@@ -133,7 +132,7 @@ export function HubView({
       <section className="grid gap-4 lg:grid-cols-3">
         <div className="rw-card min-w-0 rounded-2xl p-5 lg:col-span-2">
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-            Active Edition Lens
+            Choose Your Version
           </p>
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
             NA / EU Definitive vs. JP Original (Apr 2007)
@@ -178,7 +177,7 @@ export function HubView({
         <div className="rw-card flex min-w-0 flex-col justify-between rounded-2xl p-5">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-brass)]">
-              Playstyle &amp; Ch. 6-5 Cutoff Guard
+              How Do You Want to Play?
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Guide Focus
@@ -196,7 +195,7 @@ export function HubView({
                       : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)]'
                   }`}
                 >
-                  {gm === 'completionist' ? '100% + Midlight' : 'Story + Zero Missables'}
+                  {gm === 'completionist' ? '100% Guide' : 'Story & Missables'}
                 </button>
               ))}
             </div>
@@ -204,7 +203,11 @@ export function HubView({
 
           <div className="mt-4 space-y-1.5 border-t border-[var(--border-subtle)] pt-3">
             <p className="font-mono text-[10.5px] font-bold uppercase tracking-wider text-[var(--ink-muted)]">
-              100% Secret Ending Gates (Before Ch. 6-5!)
+              Secret Ending Checklist
+            </p>
+            <p className="text-xs text-[var(--ink-secondary)]">
+              Finish Missions 53, 55, and 59 before starting Mission 6-4 (M28). It leads straight
+              into 6-5 (M29), the permanent cutoff, without a chance to return to the Galbana.
             </p>
             {gates.map((g) => (
               <div key={g.id} className="flex items-center justify-between gap-2 text-xs">
@@ -214,7 +217,7 @@ export function HubView({
                     g.satisfied ? 'text-[var(--accent-emerald)]' : 'text-[var(--accent-brass)]'
                   }`}
                 >
-                  {g.satisfied ? '✓ SECURED' : 'PENDING'}
+                  {g.satisfied ? '✓ Done' : 'Not done'}
                 </span>
               </div>
             ))}
@@ -226,14 +229,14 @@ export function HubView({
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-              Chapter-by-Chapter Telemetry (81 Numbered Missions + Final Battle)
+              Chapter-by-Chapter Progress (81 Numbered Missions + Final Battle)
             </p>
             <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
               Prologue through Chapter 10{editionMode === 'na-eu' ? ' & Midlight’s Deep' : ''}
             </h2>
           </div>
           <span className="font-mono text-xs text-[var(--ink-muted)]">
-            Click any Chapter to open its walkthrough &amp; boss tactics
+            Pick a chapter for step-by-step help and boss tips
           </span>
         </div>
 

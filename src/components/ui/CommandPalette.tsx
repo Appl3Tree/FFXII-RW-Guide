@@ -131,7 +131,7 @@ export function CommandPalette({
               setQuery(e.target.value);
               setActiveIndex(0);
             }}
-            placeholder="Search 81 Missions, M53/55/59 cutoff, 51 Espers, Anastasia, Cu Sith, Midlight’s Deep…"
+            placeholder="Search for a mission, location, item, or enemy…"
             aria-label="Search Revenant Wings guide"
             className="w-full rounded-lg bg-transparent px-1 py-0.5 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)]"
           />
@@ -205,8 +205,8 @@ export function CommandPalette({
         <div className="flex items-center justify-between border-t border-[var(--border-subtle)] px-4 py-2 text-[11px] text-[var(--ink-muted)]">
           <span>
             {loadingExt
-              ? 'Loading 51 Espers, Cu Sith Synthesis & Bestiary index…'
-              : `${allDocs.length} indexed entries`}
+              ? 'Loading more guide entries…'
+              : `${allDocs.length} guide entries`}
           </span>
           <span className="font-mono">↑↓ navigate · Enter open</span>
         </div>

@@ -88,7 +88,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     prerequisite: 'Clear Mission 15 (Ch. 3-5) and check the Noticeboard',
     rewards: '3,200 gil, Terra Earrings (faster Filo scavenging), Auracite ×3 (chests: Beastlord Pelt W, Ancient Turtle Shell N, Water Crystal E)',
     missable: true,
-    cutoffNote: "Complete BEFORE launching Mission 6-4 (which chains straight into M29 / 6-5: Balthier's Betrayal)! (Some guides cite M8-1, so clear in Ch. 4–6.)",
+    cutoffNote: "Complete BEFORE launching Mission 6-4 (M28), which chains straight into M29 / 6-5: Balthier's Betrayal with no return to the Galbana!",
     tip: 'PERMANENTLY MISSABLE! Crush the Bangaa rushing the gate first, open the W/N/E chests before wiping the final leader, keep Penelo on Esunaga, and verify completion in the Ship’s Log well before M28 (6-4).',
   },
   {
@@ -112,7 +112,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     prerequisite: 'Clear Mission 24 (Ch. 5-4) and check the Noticeboard',
     rewards: "6,800 gil, Shaman's Robes (Kytes), Auracite ×3 (Goblin Pouch: Yellow / Silver Liquid)",
     missable: true,
-    cutoffNote: "Complete BEFORE launching Mission 6-4 (which chains straight into M29 / 6-5: Balthier's Betrayal)! (Some guides cite M8-1, so clear in Ch. 6.)",
+    cutoffNote: "Complete BEFORE launching Mission 6-4 (M28), which chains straight into M29 / 6-5: Balthier's Betrayal with no return to the Galbana!",
     tip: 'PERMANENTLY MISSABLE! Fails if either allied Aegyl dies. Stay ahead of both flyers to intercept Ranged Fusiliers/Cu Sith, bring Water for Fire foes, and save Vaan’s Pyroclasm for the Ninja.',
   },
   {
@@ -122,8 +122,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     chapterId: 'ch6',
     unlockChapter: 'Ch. 6',
     location: 'Underfane of Huin Qul (Muruc Cashuac)',
-    prerequisite: 'Clear Mission 24 (Ch. 5-4), forge distinct weapon types with Cu Sith (11–12 tested minimum in NA/EU; 14 in JP/walkthroughs), exit & re-enter Sky Saloon, and talk to Cu Sith',
-    rewards: 'Everburn, Recipe Book: Everburn Essentials (rb-15) (Goblin Pouch: Fire Magicite / Fire Crystal)',
+    prerequisite: 'Clear Mission 24 (Ch. 5-4), forge 12+ different weapon recipes with Cu Sith (check from 11–14 in NA/EU; 14 in JP), exit and re-enter the Sky Saloon, then talk to Cu Sith',
+    rewards: 'Everburn, Recipe Book: Everburn Essentials (Goblin Pouch: Fire Magicite / Fire Crystal)',
     tip: 'Acquiring the objective Everburn node ends the mission immediately — gather the S Volatile Compound (Bomb Crank), center Fire Shard, and N Massive Bone nodes first. Bring Water damage for Fire Drakes.',
   },
   {
@@ -145,8 +145,8 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 6',
     location: 'Oghu, the Veiled Isle (Muruc Cashuac)',
     prerequisite: 'Clear Mission 24 (Ch. 5-4) and check the Noticeboard',
-    rewards: 'Pressurizer, Auracite ×1 (chests: Ice Lance [N], Rime Wand [NW] per sephirosuy/IGN; sparksmf notes Sapphire/Water Crystal; Goblin Pouch: Coral Branch / Pearl)',
-    tip: 'Open the N and NW chests (Ice Lance / Rime Wand; sparksmf lists Sapphire/Water Crystal) and harvest Coral/Pearl (S), Storm Shards (Mid-S), and Rabbit/Coeurl/Beastlord Pelts before defeating Leviathan. Send Filo/Llyud past the NW chest to seal Leviathan’s gate; pack Lightning flyers for Leviathan and Fire for Shivan/Ice Drakes.',
+    rewards: 'Pressurizer, Auracite ×1 (chests: Ice Lance [N], Rime Wand [NW]; Goblin Pouch: Coral Branch / Pearl)',
+    tip: 'Open the north and northwest chests (Ice Lance and Rime Wand) and harvest Coral/Pearl (south), Storm Shards (mid-south), and Rabbit/Coeurl/Beastlord Pelts before defeating Leviathan. Send Filo or Llyud past the northwest chest to seal Leviathan’s gate; bring Lightning flyers for Leviathan and Fire for Shivan and Ice Drakes.',
   },
   {
     id: 'm59',
@@ -246,7 +246,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 8',
     location: 'Ymir Qul Underground — Auralith’s Cradle (Arda)',
     prerequisite: 'Clear M33 (Ch. 7-4) and check the Noticeboard',
-    rewards: 'Vortex (Filo BiS), Brave Suit (Balthier BiS), Auracite ×1, Shemhazai pact, Balthier Quickening (Element of Treachery)',
+    rewards: "Vortex (Filo's best weapon), Brave Suit (Balthier's best armor), Auracite ×1, Shemhazai pact, Balthier Quickening (Element of Treachery)",
     tip: 'Mandatory leader: Balthier. Capture the left gate, summon Ground Rank III Hashmal/Titan, build Quickenings on Vampyrs/Ixions, clear ranged Sagittarius escorts, and fight Lightning/Melee Shemhazai near the NE gate outside Soul Purge’s line.',
   },
   {
@@ -257,7 +257,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 8',
     location: 'Gugoza Falls (Tswarra)',
     prerequisite: 'Clear M33 (Ch. 7-4) and check the Noticeboard',
-    rewards: 'Dancing Queen (Penelo BiS), Battle Suit (Fran BiS), Auracite ×1, Exodus pact, Fran Quickening (Gaze of the Void)',
+    rewards: "Dancing Queen (Penelo's best armor), Battle Suit (Fran's best armor), Auracite ×1, Exodus pact, Fran Quickening (Gaze of the Void)",
     tip: 'Mandatory leader: Fran (0 Summoning Gates — deploy Rank II Fire Lamias/Wyverns + Carbuncles). Intercept the Malboro pack with Esunaga ready, gather W Oakwood, SW Dragon Whisker, and E Sundust nodes, and focus ranged Fire on Earth/Flying Exodus.',
   },
   {
@@ -268,7 +268,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Zwaua Rainwood (Tswarra)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: '11,000 gil, Dueling Mask (Fran BiS accessory), Auracite ×3 (Goblin Pouch: Storm Magicite / Storm Crystal)',
+    rewards: "11,000 gil, Dueling Mask (Fran's best accessory), Auracite ×3 (Goblin Pouch: Storm Magicite / Storm Crystal)",
     tip: 'Three leaders only, NO Espers. Pull to the right corner to isolate foes: Rikken is Melee (counter with Llyud), Elza is Ranged and Fire-weak, and Raz is Flying (counter with Kytes’s Flare/Firaga or Balthier) while Penelo heals.',
   },
   {
@@ -279,7 +279,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Shadow of Paharo (Tormelados)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: '12,000–15,000 gil, Sagittarius (Fran BiS), Diamond Ring (Balthier BiS range accessory), Auracite ×2',
+    rewards: "12,000–15,000 gil, Sagittarius (Fran's best weapon), Diamond Ring (Balthier's best range accessory), Auracite ×2",
     tip: "Mandatory leader: Balthier. Final rematch with Ba'Gamnan (Disable-immune, Fire-resistant). Capture the left Goblin gate first, drop ranged Gijuk → Bwagi/Rinok, use Ground vs. Ramuh and Water vs. Lamias, then focus flying/Water damage onto Ba'Gamnan.",
   },
   {
@@ -290,7 +290,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Dalmasca Estersand (Ivalice)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: '18,000 gil, Recipe Book: Anvil of Earth (rb-13), Sun Earrings, Auracite ×2 (Goblin Pouch: Spinel / Ruby)',
+    rewards: '18,000 gil, Recipe Book: Anvil of Earth, Sun Earrings, Auracite ×2 (Goblin Pouch: Spinel / Ruby)',
     tip: 'Capture every Summoning Gate. Counter flying Aegyl leaders with ranged units and bring Fire for Ground foes, Titan, and Shivars. Leave one gate uncaptured until you harvest N Earth Gem, W Ruby, S Pure Gold, and E Wyvern Wing nodes.',
   },
   {
@@ -301,7 +301,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Dalmasca Estersand (Ivalice)',
     prerequisite: 'Clear M39 and M65 (Incentive), forge 41+ distinct weapons (55+ in JP), exit & re-enter Sky Saloon, and talk to Cu Sith',
-    rewards: "Recipe Book: Forbidden Grimoire (rb-14), Wizard's Satchel (Kytes BiS accessory), Auracite ×1 (Goblin Pouch: Opal / Diamond)",
+    rewards: "Recipe Book: Forbidden Grimoire, Wizard's Satchel (Kytes's best accessory), Auracite ×1 (Goblin Pouch: Opal / Diamond)",
     tip: 'Gather N Sundust, N Storm Gem, W Wyrm Bone, and S Diamond nodes BEFORE the Rare Gemstone objective node ends the map! Use Fire on Cactoids, Ground on Thunder Wolves/Sagittarius, and Water on Wyverns.',
   },
   {
@@ -312,7 +312,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Giza Plains (Ivalice)',
     prerequisite: 'Clear M39 and M64 (Comfort Food), then speak with Penelo twice in the Sky Saloon',
-    rewards: 'Recipe Book: Hammer of Lightning (rb-12), Rune Armlet (Penelo BiS accessory), Auracite ×1 (Goblin Pouch: Destrier Mane / Dragon Whisker)',
+    rewards: "Recipe Book: Hammer of Lightning, Rune Armlet (Penelo's best accessory), Auracite ×1 (Goblin Pouch: Destrier Mane / Dragon Whisker)",
     tip: 'WARNING: The Golems on this map are Level 99 — DO NOT fight them! Slip around the back path, clear Lv. 48–50 Quetzalcoatls/Wolves as needed, and rush the Starfruit tree before southern spawns converge.',
   },
   {
@@ -323,7 +323,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Paramina Rift (Ivalice)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: '22,500 gil, Volcano (Ashe BiS), Maximillian (Basch BiS), Auracite ×1, Zalera pact, Basch Quickening (Apocalypse Shield)',
+    rewards: "22,500 gil, Volcano (Ashe's best weapon), Maximillian (Basch's best armor), Auracite ×1, Zalera pact, Basch Quickening (Apocalypse Shield)",
     tip: 'Mandatory leader: Basch. Bring Ultima/Penelo Holy for undead Zombies/Vampyrs and Fire for Ice Drakes. Capture gates methodically, rush ranged Zalera with melee units during spawn lulls, and spread out against Holyja.',
   },
   {
@@ -334,7 +334,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Roda Volcano (Ivalice)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: '20,000 gil, Recipe Book: Forged by Fire (rb-10), Auracite ×3 (Goblin Pouch: Wyvern / Ring Wyrm / Emperor Scales)',
+    rewards: '20,000 gil, Recipe Book: Forged by Fire, Auracite ×3 (Goblin Pouch: Wyvern / Ring Wyrm / Emperor Scales)',
     tip: 'Destroy the enemy Soul Crystal at Roda Volcano while protecting yours. Hold home defense with ranged counters against flying Aegyl leaders while sending Water Espers and a flanking squad to shatter the enemy crystal.',
   },
   {
@@ -343,9 +343,9 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     name: 'Restoring Honor',
     chapterId: 'ch9',
     unlockChapter: 'Ch. 9',
-    location: 'Feol Warren (Ivalice — US script & JP guides confirm Feol Warren; sparksmf mislabels Roda Volcano)',
+    location: 'Feol Warren (Ivalice)',
     prerequisite: 'Clear M39 and M60 (Materialistic), view the Sky Saloon renovation, and talk to Tomaj',
-    rewards: '24,000 base gil (30,000 w/ Golden Ring), Recipe Book: Tempered in Ice (rb-11), Garnet Ring, Auracite ×1 (NA/EU 10% discount is automatic in Ch. 8; JP ties it to M76)',
+    rewards: '24,000 base gil (30,000 with Golden Ring), Recipe Book: Tempered in Ice, Garnet Ring, Auracite ×1 (NA/EU 10% discount is automatic in Ch. 8; JP ties it to M76)',
     tip: 'King Bomb is Fire · Ranged (Lv. 55, 2,650 HP — NOT Flying!), weak to Water, casting Fire Breath and Firaja. Snipe Self-Destructing Bombs from range, harvest W Adamant Ore, Fire Gem, and N Bomb Crank nodes, then dive King Bomb with Water melee units and Blizzaga under Shellga.',
   },
   {
@@ -356,7 +356,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 9',
     location: 'Oghu, the Veiled Isle (Muruc Cashuac)',
     prerequisite: 'Clear Mission 39 (Ch. 8 finale: Wayward Soul) and check the Noticeboard',
-    rewards: "Formalhaut / Fomalhaut (Balthier BiS), Glimmering Robes (Ashe BiS), Auracite ×1, Famfrit pact, Ashe Quickening (Empyrean's Edict) + chests: Corsair's Frock [NE], Cleric's Robes [E]",
+    rewards: "Formalhaut / Fomalhaut (Balthier's best weapon), Glimmering Robes (Ashe's best armor), Auracite ×1, Famfrit pact, Ashe Quickening (Empyrean's Edict) + chests: Corsair's Frock [NE], Cleric's Robes [E]",
     tip: "Mandatory leader: Ashe. Famfrit advances after a timer, so send Filo/Llyud immediately to loot Corsair's Frock (NE) and Cleric's Robes (E) and gather Pearl/Water Gem nodes! Counter Water/Ranged Famfrit with Lightning melee units, Fire for Arctic Wolves, and Shellga for Tsunami.",
   },
   {
@@ -367,7 +367,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 10',
     location: 'Gates of Shattered Time (Keep of Forgotten Time)',
     prerequisite: 'Clear Mission 43 (Ch. 9-4: The Unconscionable)',
-    rewards: 'Gigas Chestplate (Vaan BiS), Mirage Vest (Filo BiS) (Goblin Pouch: Fire Crystal / Fire Gem)',
+    rewards: "Gigas Chestplate (Vaan's best armor), Mirage Vest (Filo's best armor) (Goblin Pouch: Fire Crystal / Fire Gem)",
     tip: 'Capture all Summoning Gates. Respect the central Tonberry pack (use flyers + Shining Ray), counter melee Djinn/Ramih with Water, Ground vs. Raiden, and Fire Melee vs. ranged Shivans.',
   },
   {
@@ -378,7 +378,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 10',
     location: "Gates of Shattered Time (battle stage: [[SPOILER:The Mastermind's|Feolthanos, the]] Last Auralith)",
     prerequisite: 'Clear Mission 43 (Ch. 9-4: The Unconscionable)',
-    rewards: 'Excalibur (Basch BiS), Gungnir (Llyud BiS), Lordly Robes (Kytes BiS), Ribbon (Ashe BiS accessory), Bahamut pact (Goblin Pouch: Water Crystal / Water Gem)',
+    rewards: "Excalibur (Basch's best weapon), Gungnir (Llyud's best weapon), Lordly Robes (Kytes's best armor), Ribbon (Ashe's best accessory), Bahamut pact (Goblin Pouch: Water Crystal / Water Gem)",
     tip: 'Take the SE gate, rush W to clear Goblins/Shivans/Carbuncles, and use the Titan pull trick: Titan will not aggro until hit, so park at the W gate, poke Titan with Llyud’s Jump, lure him back, and capture the W gate BEFORE killing Titan! Then beat Ramuh (Ground) → Shiva (Fire) → Ifrit (Water) → Bahamut (Ranged; Slow/Sleep vulnerable).',
   },
   {
@@ -389,7 +389,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 10',
     location: 'Well of Whispered Oaths (Keep of Forgotten Time)',
     prerequisite: 'Clear Mission 43 (Ch. 9-4: The Unconscionable)',
-    rewards: 'Ultima Weapon (Vaan), Raqs Sharqi (Penelo BiS), Zodiark pact (Goblin Pouch: Storm Crystal / Storm Gem)',
+    rewards: "Ultima Weapon (Vaan), Raqs Sharqi (Penelo's best weapon), Zodiark pact (Goblin Pouch: Storm Crystal / Storm Gem)",
     tip: "Zodiark (Lv. 95, Ranged) never leaves the top platform. Capture center + side gates and use the Lv. 60-viable Apocalypse Shield loop: load Basch with Bahamut + Golems + Carbuncle, send ONLY his Espers onto Zodiark while leaders wait in center, trigger Apocalypse Shield on contact to nullify Graviga/Final Eclipse while recharging Mist, and repeat!",
   },
   {
@@ -400,7 +400,7 @@ export const SIDE_MISSIONS: SideMissionEntry[] = [
     unlockChapter: 'Ch. 10',
     location: 'Gates of Shattered Time (Keep of Forgotten Time)',
     prerequisite: 'Clear Mission 43 (Ch. 9-4: The Unconscionable)',
-    rewards: 'Durandal, Gaia Amulet (Llyud BiS), Gilgamesh pact (Goblin Pouch: Earth Crystal / Earth Gem)',
+    rewards: "Durandal, Gaia Amulet (Llyud's best armor), Gilgamesh pact (Goblin Pouch: Earth Crystal / Earth Gem)",
     tip: 'Three leaders only, NO Espers. Run Basch (Shining Ray + Protectga/Apocalypse Shield) or Llyud (flying tank + Revive) alongside Kytes (Flare) and Penelo (Curaga/Raise kept far back). Kill Enkidu first to stop Warcry Disable, then burst melee Gilgamesh through Masamune.',
   },
 ];
@@ -508,18 +508,18 @@ export const FREE_BATTLE_SUMMARY: {
     id: 'pk-free-monster-18',
     category: 'Monster Melees',
     count: 18,
-    highlights: '18 repeatable area monster skirmishes across Lemurés and Ivalice. Dalmasca Estersand (Wyrm Bone/Storm Gem/Sundust) and Giza Plains (Dragon Whisker) are premier material farms; clearing all 18 awards RA achievement They Did the Monster Mash.',
+    highlights: '18 repeatable area monster skirmishes across Lemurés and Ivalice. Dalmasca Estersand (Wyrm Bone/Storm Gem/Sundust) and Giza Plains (Dragon Whisker) are great material farms; clearing all 18 unlocks the RetroAchievements award They Did the Monster Mash.',
   },
   {
     id: 'pk-free-summon-12',
     category: 'Summoning Melees',
     count: 12,
-    highlights: '12 gate-driven Esper brawls yielding high-tier synthesis drops: Gates of Shattered Time (Everburn), Dalmasca Estersand (Ruby/Earth Gem), Oghu (Pearl), Paramina Rift (Soul Powder), Heaven’s Vigil (Wyvern Wing), and Feol Warren (Adamant Ore/Bomb Crank). Awards RA Master of Muster.',
+    highlights: '12 gate-driven Esper brawls yielding high-tier synthesis drops: Gates of Shattered Time (Everburn), Dalmasca Estersand (Ruby/Earth Gem), Oghu (Pearl), Paramina Rift (Soul Powder), Heaven’s Vigil (Wyvern Wing), and Feol Warren (Adamant Ore/Bomb Crank). Clearing all 12 unlocks the RetroAchievements award Master of Muster.',
   },
   {
     id: 'pk-free-pirate-2',
     category: 'Sky Pirate Melees',
     count: 2,
-    highlights: '2 rival sky-pirate free battles testing leader-vs-leader tactics without story cutoffs. Combine with Monster & Summoning Melees to hit 5 / 20 / 100 total wins for Filo’s three Flowerbed Mementos and RA Premiere Privateer.',
+    highlights: '2 rival sky-pirate free battles testing leader-vs-leader tactics without story cutoffs. Combine with Monster & Summoning Melees to hit 5 / 20 / 100 total wins for Filo’s three Flowerbed Mementos and the RetroAchievements award Premiere Privateer.',
   },
 ];

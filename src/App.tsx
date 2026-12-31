@@ -27,10 +27,10 @@ const AchievementsView = lazy(() =>
 );
 
 const SECRET_GATES = [
-  { id: 'gate-m53', label: 'M53: The Trodden Past (Before 6-5!)', requiredIds: ['m53'] },
-  { id: 'gate-m55', label: 'M55: Rally to the Cause (Before 6-5!)', requiredIds: ['m55'] },
-  { id: 'gate-m59', label: 'M59: That Left Behind (Before 6-5!)', requiredIds: ['m59'] },
-  { id: 'gate-100', label: 'Empyreal Crest — 81/81 Missions (Lv. 99 Finale)', requiredIds: ['mem-14'] },
+  { id: 'gate-m53', label: 'Mission 53: The Trodden Past', requiredIds: ['m53'] },
+  { id: 'gate-m55', label: 'Mission 55: Rally to the Cause', requiredIds: ['m55'] },
+  { id: 'gate-m59', label: 'Mission 59: That Left Behind', requiredIds: ['m59'] },
+  { id: 'gate-100', label: 'Empyreal Crest (81/81 missions in Chapter 10)', requiredIds: ['mem-14'] },
 ];
 
 export function App() {
@@ -238,13 +238,13 @@ export function App() {
                 }`}
               >
                 {!guide.user
-                  ? 'Sync'
+                  ? 'Cloud Account'
                   : guide.syncStatus === 'syncing'
                     ? 'Syncing…'
                     : guide.syncStatus === 'error'
-                      ? 'Sync Error'
+                      ? 'Sync Paused'
                       : guide.syncStatus === 'conflict'
-                        ? 'Conflict'
+                        ? 'Choose Save'
                         : 'Synced'}
               </button>
             </div>
@@ -346,7 +346,7 @@ export function App() {
           <Suspense
             fallback={
               <div className="rw-card rounded-2xl p-8 text-center font-mono text-xs text-[var(--ink-muted)]">
-                Loading Galbana sky-archive…
+                Loading guide…
               </div>
             }
           >

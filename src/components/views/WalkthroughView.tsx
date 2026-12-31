@@ -113,10 +113,10 @@ export function WalkthroughView({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-              Side-by-Side Campaign &amp; Cutoff Walkthrough
+              Main Story &amp; Missable Missions
             </p>
             <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              Prologue – Ch. 10{editionMode === 'na-eu' ? ' & Midlight’s Deep' : ''} ({visibleStops.length} Stops)
+              Walkthrough: Prologue to Chapter 10
             </h1>
           </div>
           <label className="flex cursor-pointer items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-3 py-1.5 text-xs font-semibold text-[var(--ink-primary)]">
@@ -126,7 +126,7 @@ export function WalkthroughView({
               onChange={(e) => onSetShowOnlyMissables(e.target.checked)}
               className="h-3.5 w-3.5 accent-[var(--accent-auracite)]"
             />
-            Only Missables &amp; Cutoffs
+            Show Only Missables
           </label>
         </div>
 
@@ -155,7 +155,7 @@ export function WalkthroughView({
                   : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
               }`}
             >
-              {ch.shortLabel}
+              {ch.id === 'midlight' ? 'Bonus Dungeon' : ch.shortLabel}
             </button>
           ))}
         </div>
@@ -218,7 +218,7 @@ export function WalkthroughView({
               {stop.cutoffWarning && (
                 <div className="rw-callout-danger mt-3 rounded-xl px-3.5 py-2.5 text-xs text-[var(--ink-primary)]">
                   <strong className="font-mono uppercase tracking-wider text-[var(--accent-danger)]">
-                    Permanent Cutoff / Missable Warning:{' '}
+                    {stop.chapterId === 'ch10' ? 'Before the Final Battle: ' : 'Missable Missions: '}
                   </strong>
                   <SpoilerText text={stop.cutoffWarning} spoilerSafe={spoilerSafe} />
                 </div>
@@ -340,7 +340,7 @@ export function WalkthroughView({
               {stop.inlineEnemies.length > 0 && (
                 <div className="mt-4">
                   <p className="mb-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    Inline Area Bosses &amp; Foes (Click to Inspect Weaknesses &amp; Tactics)
+                    Enemies: Choose One for Weaknesses and Tips
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {stop.inlineEnemies.map((enemyName) => {
@@ -390,7 +390,7 @@ export function WalkthroughView({
                         >
                           {!entry ? (
                             <p className="text-[var(--ink-muted)]">
-                              {loadingBestiary ? 'Loading Bestiary data…' : `No entry for ${fallbackAlias}.`}
+                              {loadingBestiary ? 'Loading enemy details…' : `No entry for ${fallbackAlias}.`}
                             </p>
                           ) : (
                             <div className="space-y-1">

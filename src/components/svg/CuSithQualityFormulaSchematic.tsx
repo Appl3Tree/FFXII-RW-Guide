@@ -14,7 +14,7 @@ export function CuSithQualityFormulaSchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-brass)]">
-            Verified Cu Sith Weapon Synthesis Quality Matrix
+            Cu Sith Weapon Synthesis Quality Chart
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             Low (1) / Med (2) / High (3) Material Points → ATK/M.ATK Bonus &amp; Q&amp;A Stat Multiplier
@@ -53,7 +53,7 @@ export function CuSithQualityFormulaSchematic() {
             SPECIAL STORY SWORD — ANASTASIA (Ch. 7 Story Reward, NOT a Cu Sith Recipe)
           </text>
           <text x="481" y="156" textAnchor="middle" className="svg-sub" fontSize="10.6" fontFamily="JetBrains Mono, monospace">
-            Base 80 ATK / 40 M.ATK / 60 AtkSpd (+15 Spd) → +10 All Upgradeable Stats per Midlight’s Deep Clear (cap 999, NA/EU)
+            Base 80 ATK / 40 M.ATK / 60 Attack Speed (+15 Speed) → +10 All Upgradeable Stats per Midlight’s Deep Clear (cap 999, NA/EU)
           </text>
         </svg>
       </div>

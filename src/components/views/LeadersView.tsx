@@ -24,7 +24,7 @@ export function LeadersView({ focusRequest, onClearFocus }: LeadersViewProps) {
           All 9 Permanent Sky Pirate Group Leaders (Up to 5 Deployed per Mission)
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Abilities, Quickenings, Gambits &amp; BiS Endgame Loadouts
+          Abilities, Quickenings, Gambits &amp; Best Endgame Gear
         </h1>
         <p className="mt-1 text-xs text-[var(--ink-secondary)]">
           Only Group Leaders can capture Summoning Gates (+10 Max Affinity), equip gear, learn
@@ -65,10 +65,10 @@ export function LeadersView({ focusRequest, onClearFocus }: LeadersViewProps) {
 
             <div className="mt-3 space-y-1 border-t border-[var(--border-subtle)] pt-2.5 text-[11px]">
               <p>
-                <strong className="text-[var(--accent-auracite)]">BiS Weapon:</strong> {l.bestWeapon}
+                <strong className="text-[var(--accent-auracite)]">Best Weapon:</strong> {l.bestWeapon}
               </p>
               <p>
-                <strong className="text-[var(--accent-brass)]">BiS Armor:</strong> {l.bestArmor}
+                <strong className="text-[var(--accent-brass)]">Best Armor:</strong> {l.bestArmor}
               </p>
               <p>
                 <strong className="text-[var(--accent-emerald)]">Top Accessory:</strong>{' '}

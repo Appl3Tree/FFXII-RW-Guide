@@ -155,7 +155,7 @@ export function SynthesisView({
                   Book: {r.book}
                 </p>
                 <p className="mt-1 text-[var(--ink-primary)]">
-                  <strong>High-Grade Mats:</strong> {r.highIngredients}
+                  <strong>High-Grade Materials:</strong> {r.highIngredients}
                 </p>
                 <p className="mt-1 text-[11px] text-[var(--ink-secondary)]">{r.statsNote}</p>
               </article>

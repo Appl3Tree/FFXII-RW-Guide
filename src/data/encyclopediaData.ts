@@ -29,7 +29,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     unitAndElement: 'Melee · Immune to all status ailments',
     weakness: 'Flying units (Filo, Llyud) & ranged backup once Esper escorts fall',
     keyAttacks: 'High-speed melee combos & Rank III Esper deployments (Shiva, Odin, Mateus)',
-    tactics: 'In M14 and M24 the Judge withdraws after the opening skirmish, leaving a Rank III Esper behind. In M28, keep NPC Balthier alive, drop Mateus with Lightning first, then focus the Judge.',
+    tactics: 'In M14 and M24 the Judge withdraws after the opening skirmish, leaving a Rank III Esper behind. In M28, keep guest ally Balthier alive, drop Mateus with Lightning first, then focus the Judge.',
   },
   {
     id: 'be-mydia',
@@ -71,7 +71,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     unitAndElement: 'Full Triangle Trio — Rikken (Melee), Elza (Ranged, Fire weak), Raz (Flying)',
     weakness: 'Flying vs. Rikken, Fire/Melee vs. Elza, Ranged vs. Raz',
     keyAttacks: 'Coordinated triangle pressure & rapid chest scavenging in Ch. 4',
-    tactics: 'In Ch. 4, beat Rikken’s NPC crew to field chests. In M69 (3 leaders, no Espers), deploy Llyud vs. Rikken, Kytes (Firaga) vs. Raz/Elza, and Penelo for steady healing.',
+    tactics: 'In Ch. 4, beat Rikken’s rival crew to field chests. In M69 (3 leaders, no Espers), deploy Llyud vs. Rikken, Kytes (Firaga) vs. Raz and Elza, and Penelo for steady healing.',
   },
   {
     id: 'be-feolthanos',
@@ -111,7 +111,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     category: 'Story Boss',
     chapters: 'Ch. 3 (M14), Ch. 10 (M79)',
     unitAndElement: 'Water · Ranged (Rank III)',
-    weakness: 'FIRE (verified Water-branch exception!) & Melee front-liners (Ifrit, Balasa, Djinn, Vaan)',
+    weakness: 'Fire (Water-branch exception) & Melee front-liners (Ifrit, Balasa, Djinn, Vaan)',
     keyAttacks: 'Triple Slap, Diamond Dust (wide Water AoE + Stop)',
     tactics: 'Do NOT bring Lightning — Shiva is weak to Fire! Rush with Fire melee units and spread Penelo outside Diamond Dust’s Stop cone.',
   },
@@ -143,7 +143,7 @@ export const BESTIARY_ENTRIES: BestiaryEntry[] = [
     unitAndElement: 'Water · Flying (Rank III)',
     weakness: 'Lightning Ranged units (Kytes Thundaga, Sagittarius, Tiamat, Balthier)',
     keyAttacks: 'Flash-Freeze (line spear), Blizzaja (heavy Water AoE)',
-    tactics: 'Keep ranged Lightning units fanned out so Flash-Freeze only clips one target at a time, and keep NPC Balthier healed during M28.',
+    tactics: 'Keep ranged Lightning units fanned out so Flash-Freeze only clips one target at a time, and keep guest ally Balthier healed during M28.',
   },
   {
     id: 'be-titan',

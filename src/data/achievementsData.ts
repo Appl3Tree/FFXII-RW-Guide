@@ -110,7 +110,7 @@ export const SKY_SALOON_MEMENTOS: MementoEntry[] = [
     category: 'Crests',
     title: 'Revenant Slayer',
     mementoName: 'Empyreal Crest',
-    requirement: 'Reach 100% mission completion (all 81 / 81 numbered missions: M01–45 + M46–81; JP literal: Supreme Heavenly Crest / Revenant Dreamer; JP guide also describes Bronze Crest at 10% missions)',
+    requirement: 'Reach 100% mission completion (all 81 / 81 numbered missions: M01–45 + M46–81)',
     missable: true,
     tip: 'PERMANENTLY MISSABLE via M53, M55, and M59! Clear all three before Mission 6-4/6-5, then after clearing M44–45 in Ch. 10 return to the Galbana to claim the Empyreal Crest before facing the Lv. 99 Final Battle (Midlight’s Deep is not required).',
   },
@@ -128,7 +128,7 @@ export const RETROACHIEVEMENTS_SUMMARY: {
   totalAchievements: 74,
   totalPoints: 724,
   missableCount: 4,
-  editionNote: "Nintendo DS Set #16572 includes all 10 Midlight's Deep floor achievements and Anastasia's upgrade milestone, so full mastery requires the NA or EU/PAL release (not JP 2007). Clear M53, M55, and M59 before Mission 6-5 to protect 100% / Secret Ending achievements.",
+  editionNote: "The Nintendo DS RetroAchievements list includes all 10 Midlight's Deep floor achievements and Anastasia's upgrade milestone, so full mastery requires the NA or EU/PAL release (not JP 2007). Clear M53, M55, and M59 before Mission 6-5 to protect 100% / Secret Ending achievements.",
   highlights: [
     {
       name: 'Ever After',

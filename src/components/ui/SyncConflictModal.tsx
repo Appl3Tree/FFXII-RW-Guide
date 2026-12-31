@@ -40,7 +40,14 @@ export function SyncConflictModal({
     conflict.localState.preferences.guideMode !== conflict.cloudState.preferences.guideMode;
   const spoilerDiffers =
     conflict.localState.preferences.spoilerSafe !== conflict.cloudState.preferences.spoilerSafe;
-  const formatTime = (ts: number) => (ts > 0 ? new Date(ts).toLocaleString() : 'Not timestamped');
+  const localUpdatedAt =
+    conflict.localState.updatedAt > 0
+      ? new Date(conflict.localState.updatedAt).toLocaleString()
+      : 'Unknown';
+  const cloudUpdatedAt =
+    conflict.cloudState.updatedAt > 0
+      ? new Date(conflict.cloudState.updatedAt).toLocaleString()
+      : 'Unknown';
 
   return (
     <div
@@ -52,21 +59,21 @@ export function SyncConflictModal({
     >
       <div className="rw-card w-full max-w-2xl rounded-2xl p-6 shadow-2xl">
         <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-brass)]">
-          Sync Conflict Detected
+          Two Copies of Your Progress
         </p>
         <h2 id="conflict-modal-title" className="font-display text-xl font-bold text-[var(--ink-primary)]">
-          Reconcile Your Revenant Wings Progress
+          Choose Which Progress to Keep
         </h2>
         <p id="conflict-modal-desc" className="mt-1 text-sm text-[var(--ink-secondary)]">
-          This device and your cloud save have different milestones, notes, or settings. Merging
-          preserves every checked mission, Esper, Recipe Book, and Memento from both saves.
+          The progress saved on this device doesn’t match your cloud save. Choose one copy, or keep
+          every checked item from both saves.
         </p>
 
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
-            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">This Device (Local)</h3>
+            <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">This Device</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-auracite)]">{localCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.localState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {localUpdatedAt}</p>
             {conflict.onlyLocalIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyLocalIds.slice(0, 5).map((id) => (
@@ -84,7 +91,7 @@ export function SyncConflictModal({
           <div className="rounded-xl border border-[var(--border-subtle)] bg-[var(--surface-elevated)] p-4">
             <h3 className="font-display text-sm font-bold text-[var(--ink-primary)]">Cloud Save</h3>
             <p className="mt-1 font-mono text-xs text-[var(--accent-emerald)]">{cloudCount} items checked</p>
-            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {formatTime(conflict.cloudState.updatedAt)}</p>
+            <p className="text-[11px] text-[var(--ink-muted)]">Updated: {cloudUpdatedAt}</p>
             {conflict.onlyCloudIds.length > 0 && (
               <ul className="mt-2 space-y-1 text-xs text-[var(--ink-secondary)]">
                 {conflict.onlyCloudIds.slice(0, 5).map((id) => (
@@ -118,13 +125,13 @@ export function SyncConflictModal({
 
         <div className="mt-5 flex flex-wrap justify-end gap-2">
           <button type="button" onClick={() => onResolve('cloud')} className="btn-secondary rounded-xl px-4 py-2 text-sm font-semibold">
-            Keep Cloud
+            Keep Cloud Save
           </button>
           <button type="button" onClick={() => onResolve('local')} className="btn-secondary rounded-xl px-4 py-2 text-sm font-semibold">
-            Keep Local
+            Keep This Device’s Save
           </button>
           <button ref={mergeBtnRef} type="button" onClick={() => onResolve('merge')} className="btn-primary rounded-xl px-4 py-2 text-sm font-semibold">
-            Merge Both (Recommended)
+            Combine Progress (Recommended)
           </button>
         </div>
       </div>

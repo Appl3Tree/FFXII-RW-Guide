@@ -306,9 +306,9 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
           id: 'doc-ra-16572',
           tab: 'achievements',
           targetId: 'ra-summary',
-          rawTitle: `RetroAchievements DS Set #${achMod.RETROACHIEVEMENTS_SUMMARY.gameId} (${achMod.RETROACHIEVEMENTS_SUMMARY.totalAchievements} / ${achMod.RETROACHIEVEMENTS_SUMMARY.totalPoints} pts)`,
+          rawTitle: `RetroAchievements (Nintendo DS · ${achMod.RETROACHIEVEMENTS_SUMMARY.totalAchievements} / ${achMod.RETROACHIEVEMENTS_SUMMARY.totalPoints} pts)`,
           rawSubtitle: `${achMod.RETROACHIEVEMENTS_SUMMARY.missableCount} tagged Missable · NA/EU required for Midlight’s Deep mastery`,
-          badge: 'RA Set',
+          badge: 'Achievements',
           rawKeywords: `retroachievements 16572 74 724 ${achMod.RETROACHIEVEMENTS_SUMMARY.editionNote} ${achMod.RETROACHIEVEMENTS_SUMMARY.highlights.map((h) => `${h.name} ${h.requirement}`).join(' ')}`,
         }),
       );

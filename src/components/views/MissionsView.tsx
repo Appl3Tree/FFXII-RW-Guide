@@ -74,7 +74,7 @@ export function MissionsView({
     <div className="space-y-5">
       <div className="rw-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-          81 Numbered Mission Counter (45 Story + 36 Noticeboard) + Midlight’s Deep
+          81 Numbered Missions (45 Story and 36 Noticeboard), Plus the Final Battle
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
           Tomaj Noticeboard ({clearedNoticeboard}/36), Midlight’s Deep &amp; Free Battles
@@ -82,14 +82,16 @@ export function MissionsView({
 
         <div className="rw-callout-danger mt-3 rounded-xl px-4 py-3 text-xs text-[var(--ink-primary)]">
           <strong className="font-mono uppercase text-[var(--accent-danger)]">
-            ONLY 3 PERMANENT MISSABLES IN THE ENTIRE GAME:{' '}
+            Three Permanently Missable Missions:{' '}
           </strong>
           Complete <strong>Mission 53 (The Trodden Past)</strong>,{' '}
           <strong>Mission 55 (Rally to the Cause)</strong>, and{' '}
           <strong>Mission 59 (That Left Behind)</strong> <em>before</em> starting{' '}
-          <strong>Mission 6-5 (M29: Balthier&apos;s Betrayal)</strong>! Missing any of the three
-          permanently locks out <strong>100% Mission Completion</strong>, the{' '}
-          <strong>Empyreal Crest</strong>, and the <strong>Lv. 99 Secret Ending</strong>.
+          <strong>Mission 6-4 (M28)</strong>. It goes straight into{' '}
+          <strong>Mission 6-5 (M29: Balthier&apos;s Betrayal)</strong>, the permanent cutoff. Check
+          the Ship’s Log and keep a save from before 6-4. Without all three clears, you can’t reach{' '}
+          <strong>81/81 missions</strong>, claim the <strong>Empyreal Crest</strong>, or see the{' '}
+          <strong>secret ending</strong> on that save.
         </div>
 
         <div className="mt-3 flex flex-wrap gap-2">
@@ -138,7 +140,7 @@ export function MissionsView({
                   : 'border border-[var(--border-subtle)] bg-[var(--surface-elevated)] text-[var(--ink-secondary)]'
               }`}
             >
-              Only 3 Missables (M53/55/59)
+              Show Only Missables
             </button>
           </div>
 
@@ -167,7 +169,7 @@ export function MissionsView({
                     <div className="flex items-center gap-1.5">
                       {m.missable && (
                         <span className="rw-badge-danger rounded px-2 py-0.5 font-mono text-[9.5px] font-bold">
-                          MISSABLE BEFORE 6-5
+                          CLEAR BEFORE 6-4
                         </span>
                       )}
                       <span className="rw-badge-brass rounded px-2 py-0.5 font-mono text-[9.5px] font-bold">
@@ -176,7 +178,7 @@ export function MissionsView({
                     </div>
                   </div>
                   <p className="font-mono text-[10.5px] text-[var(--accent-auracite)]">
-                    <SpoilerText text={m.location} spoilerSafe={spoilerSafe} /> · Prereq: {m.prerequisite}
+                    <SpoilerText text={m.location} spoilerSafe={spoilerSafe} /> · How to unlock: {m.prerequisite}
                   </p>
                   {m.cutoffNote && (
                     <p className="font-semibold text-[var(--accent-danger)]">{m.cutoffNote}</p>
@@ -205,11 +207,12 @@ export function MissionsView({
           )}
 
           <div className="rw-callout-emerald rounded-xl p-4 text-xs text-[var(--ink-primary)]">
-            <strong>Best EXP &amp; Anastasia Farm (NA/EU):</strong> Unlocks in Ch. 10 at the Well of
-            Whispered Oaths after Ch. 9. Every floor awards <strong>50,000 EXP</strong> active /{' '}
-            <strong>10,000 EXP</strong> inactive (<strong>59,997 / 11,997</strong> with Ashe&apos;s{' '}
-            <em>Embroidered Tippet</em>). Clearing Floor 10 grants <strong>+10 all stats &amp; +15 Speed</strong>{' '}
-            on Vaan&apos;s <em>Anastasia</em> (infinitely repeatable up to 999). Leaving resets to Floor 1.
+            <strong>Chapter 10 Bonus Dungeon (NA/EU):</strong> Visit the Well of Whispered Oaths
+            after Chapter 9. Each floor awards <strong>50,000 EXP</strong> to active leaders and{' '}
+            <strong>10,000 EXP</strong> to reserves (<strong>59,997 and 11,997</strong>, respectively,
+            with Ashe’s <em>Embroidered Tippet</em>). Each Floor 10 clear adds <strong>+10</strong> to
+            Anastasia’s weapon ATK, weapon M.ATK, Strength, Magick, Stamina, Mind, and Speed bonuses
+            until they reach 999. Leaving sends you back to Floor 1.
           </div>
 
           <div className="grid gap-3 md:grid-cols-2">

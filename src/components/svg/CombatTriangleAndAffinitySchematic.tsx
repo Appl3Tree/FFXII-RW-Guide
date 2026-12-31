@@ -4,7 +4,7 @@ export function CombatTriangleAndAffinitySchematic() {
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-            Verified RTS Combat Triangle &amp; Summoning Rules
+            Combat Triangle &amp; Summoning Rules
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
             Melee &gt; Ranged &gt; Flying &gt; Melee · Elemental Pairs · +10 Gate Affinity
@@ -20,7 +20,7 @@ export function CombatTriangleAndAffinitySchematic() {
           viewBox="0 0 960 225"
           className="h-auto min-w-[680px] w-full"
           role="img"
-          aria-label="FFXII Revenant Wings combat triangle showing Melee beats Ranged, Ranged beats Flying, Flying beats Melee, alongside Fire-Water and Lightning-Earth pairings and Summoning Gate rules"
+          aria-label="FFXII Revenant Wings combat triangle showing Melee beats Ranged, Ranged beats Flying, Flying beats Melee, alongside the Water-Fire-Earth-Lightning elemental cycle and Summoning Gate rules"
         >
           <defs>
             <marker id="rw-tri-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -72,7 +72,7 @@ export function CombatTriangleAndAffinitySchematic() {
           </text>
 
           <text x="498" y="68" fill="var(--accent-danger)" fontSize="11" fontFamily="JetBrains Mono, monospace" fontWeight="700">
-            • Fire ↔ Water · Lightning ↔ Earth (check exceptions!)
+            • Water &gt; Fire &gt; Earth &gt; Lightning &gt; Water (check exceptions!)
           </text>
           <text x="510" y="86" className="svg-sub" fontSize="10.4">
             Ramih = Water-weak; Shiva line = Fire-weak; Chaos Flare = Non-elem.

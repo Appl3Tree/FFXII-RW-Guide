@@ -6,7 +6,24 @@ import {
   sanitizeCompanionText,
   serializeBackupJson,
 } from '../../lib/storage';
+import { SYNC_STATUS_COPY } from '../../data/guideMeta';
 import type { GuideStateV2, SyncStatus } from '../../types/guide';
+
+const BACKUP_TOO_LARGE = 'That backup file is too large to load.';
+
+function formatImportError(error: string): string {
+  if (error.startsWith('This backup belongs to ')) return 'That backup file belongs to a different guide.';
+  switch (error) {
+    case 'Backup file is empty.':
+      return 'That backup file is empty.';
+    case 'Backup file exceeds the 512 KiB safety limit.':
+      return BACKUP_TOO_LARGE;
+    case 'Unsupported backup schemaVersion.':
+      return 'That backup file was made with an unsupported version of this guide.';
+    default:
+      return 'That file is not a valid Revenant Wings backup file.';
+  }
+}
 
 interface NotesViewProps {
   state: GuideStateV2;
@@ -86,7 +103,7 @@ export function NotesView({
     a.download = `ff12-rw-guide-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setStatusMsg({ kind: 'ok', text: 'Exported JSON backup cleanly.' });
+    setStatusMsg({ kind: 'ok', text: 'Backup file saved.' });
   };
 
   const handleImport = async (e: ChangeEvent<HTMLInputElement>) => {
@@ -94,19 +111,19 @@ export function NotesView({
     e.target.value = '';
     if (!file) return;
     if (file.size > MAX_IMPORT_BYTES) {
-      setStatusMsg({ kind: 'err', text: 'Backup file exceeds the 512 KiB safety limit.' });
+      setStatusMsg({ kind: 'err', text: BACKUP_TOO_LARGE });
       return;
     }
     try {
       const res = parseBackupJson(await file.text(), allowedIds);
       if (!res.ok) {
-        setStatusMsg({ kind: 'err', text: res.error });
+        setStatusMsg({ kind: 'err', text: formatImportError(res.error) });
         return;
       }
       onImportState(res.state);
       setStatusMsg({
         kind: 'ok',
-        text: `Imported ${Object.keys(res.state.checked).length} checked items and notes safely.`,
+        text: 'Backup loaded. Your checklist and notes have been restored.',
       });
     } catch {
       setStatusMsg({ kind: 'err', text: 'Could not read the selected file.' });
@@ -119,7 +136,7 @@ export function NotesView({
         <div className="flex items-center justify-between gap-2">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-              Personal Galbana Scratchpad
+              Personal Notes
             </p>
             <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
               Airship Log &amp; Squad Notes
@@ -130,8 +147,8 @@ export function NotesView({
           </span>
         </div>
         <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-          Track Cu Sith forge counts, Midlight&apos;s Deep Anastasia clears, or your 5-Leader Gambits.
-          Saved automatically to local storage &amp; Firebase Cloud Sync.
+          Jot down what you’ve done or what you want to try next. Notes are saved automatically on
+          this device. Sign in to sync them with your cloud account.
         </p>
         <textarea
           value={draftNotes}
@@ -139,7 +156,7 @@ export function NotesView({
           onBlur={handleBlur}
           rows={14}
           maxLength={MAX_NOTES_LENGTH}
-          placeholder="Example:&#10;- Ch. 6: Cleared M53, M55, and M59 BEFORE starting 6-5!&#10;- Equipped Embroidered Tippet (Ashe) & Goblin Pouch (Kytes) for Midlight's Deep F1/F6&#10;- Anastasia clears completed: 3 (+30 all stats)"
+          placeholder="Example: Check the Ship’s Log for Missions 53, 55, and 59 before starting Mission 6-4."
           aria-label="Personal Airship Log notes"
           className="rw-input mt-3 w-full rounded-xl p-3.5 font-mono text-xs leading-relaxed"
         />
@@ -148,21 +165,21 @@ export function NotesView({
       <section className="space-y-4">
         <div className="rw-card rounded-2xl p-5">
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-            Cloud Sync &amp; JSON Backup
+            Cloud Account &amp; Backup Files
           </h2>
           <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-            Sync status: <strong className="font-mono uppercase">{syncStatus}</strong>
+            {SYNC_STATUS_COPY[syncStatus]}
           </p>
           <div className="mt-4 space-y-2.5">
             <button type="button" onClick={onOpenAuth} className="btn-primary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Manage Cloud Sync Account
+              Manage Cloud Account
             </button>
             <button type="button" onClick={handleExport} className="btn-secondary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Export JSON Backup
+              Save Backup File
             </button>
             <input ref={fileInputRef} type="file" accept="application/json,.json" onChange={(e) => void handleImport(e)} className="hidden" />
             <button type="button" onClick={() => fileInputRef.current?.click()} className="btn-secondary w-full rounded-xl px-4 py-2.5 text-xs font-semibold">
-              Import JSON Backup
+              Load Backup File
             </button>
           </div>
           {statusMsg && (
@@ -181,10 +198,10 @@ export function NotesView({
 
         <div className="rw-card rounded-2xl p-5">
           <h2 className="font-display text-base font-bold text-[var(--accent-danger)]">
-            Reset Local Progress
+            Reset Progress on This Device
           </h2>
           <p className="mt-1 text-xs text-[var(--ink-secondary)]">
-            Clears all checked milestones and notes while preserving theme &amp; edition settings.
+            Clear your checklist and notes. Your theme and edition settings will stay the same.
           </p>
           {!confirmReset ? (
             <button type="button" onClick={() => setConfirmReset(true)} className="rw-btn-danger-soft mt-3 w-full rounded-xl px-4 py-2 text-xs font-semibold">

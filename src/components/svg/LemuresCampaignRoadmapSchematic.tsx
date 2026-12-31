@@ -33,7 +33,7 @@ export function LemuresCampaignRoadmapSchematic({
     { id: 'n1', stopId: 'wt-00-prologue', title: 'Prologue–Ch. 2', sub: 'M01–10 · Galbana & Zephyr', badge: 'Ring of Pacts Opens', x: 18, y: 48, w: 222, accent: 'var(--accent-auracite)' },
     { id: 'n2', stopId: 'wt-03-ch3', title: 'Ch. 3–4 · Noticeboard', sub: 'M11–20 · M46–53 · Belias', badge: 'M53 Opens (Do Early!)', x: 256, y: 48, w: 222, accent: 'var(--accent-brass)' },
     { id: 'n3', stopId: 'wt-05-ch5', title: 'Ch. 5 · Stranded', sub: 'M21–24 · Tswarra · Odin', badge: 'No Airship / Synthesis', x: 494, y: 48, w: 222, accent: 'var(--accent-emerald)' },
-    { id: 'n4', stopId: 'wt-06-ch6-part1', title: 'Ch. 6 · HARD CUTOFF', sub: 'Before M29 (6-5 Betrayal!)', badge: 'FINISH M53, M55 & M59!', x: 732, y: 48, w: 210, accent: 'var(--accent-danger)' },
+    { id: 'n4', stopId: 'wt-06-ch6-part1', title: 'Ch. 6 · Permanent Cutoff', sub: 'Before starting 6-4 (M28)', badge: 'FINISH M53, M55 & M59', x: 732, y: 48, w: 210, accent: 'var(--accent-danger)' },
     { id: 'n5', stopId: 'wt-08-ch7', title: 'Ch. 7–8 · Lesrekta & Feol', sub: 'M30–39 · M60–68 · Chaos', badge: 'Anastasia Sword (Ch. 7)', x: 18, y: 174, w: 294, accent: 'var(--accent-brass)' },
     { id: 'n6', stopId: 'wt-10-ch9', title: 'Ch. 9–10 · Endgame Hunts', sub: 'M40–43 · M69–81 · 3 Bosses', badge: 'Bahamut · Zodiark · Gilgamesh', x: 334, y: 174, w: 300, accent: 'var(--accent-auracite)' },
     {
@@ -54,10 +54,10 @@ export function LemuresCampaignRoadmapSchematic({
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-            Verified Lemurés Sky-Chart &amp; Missable Cutoff Map
+            Chapter Map &amp; Missable Missions
           </p>
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            Prologue → Ch. 6-5 Hard Cutoff (M53 / M55 / M59) → 81/81 Secret Ending &amp; Midlight’s Deep
+            From the Prologue to the Secret Ending
           </h3>
         </div>
         <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--surface-elevated)] px-2.5 py-0.5 font-mono text-[11px] text-[var(--ink-secondary)]">
@@ -70,7 +70,7 @@ export function LemuresCampaignRoadmapSchematic({
           viewBox="0 0 960 278"
           className="h-auto min-w-[680px] w-full"
           role="group"
-          aria-label="Interactive FFXII Revenant Wings roadmap showing Prologue through Chapter 10, the permanent Ch. 6-5 cutoff for Missions 53, 55, and 59, Anastasia in Chapter 7, endgame hunts, and NA/EU Midlight's Deep"
+          aria-label="Chapter map from the prologue to Chapter 10. Finish Missions 53, 55, and 59 before starting 6-4."
         >
           <defs>
             <marker id="rw-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
@@ -82,7 +82,7 @@ export function LemuresCampaignRoadmapSchematic({
             ACT I (PROLOGUE–CH. 6): RING OF PACTS, NOTICEBOARD &amp; THE ONLY 3 MISSABLES (M53 / M55 / M59)
           </text>
           <text x="185" y="158" className="svg-title" fontSize="11.5">
-            ACT II (CH. 7–10 &amp; MIDLIGHT’S DEEP): ANASTASIA, 51 ESPERS, 81/81 MISSIONS &amp; LV. 99 FINALE
+            CHAPTERS 7–10: ANASTASIA, 51 ESPERS, 81/81 MISSIONS &amp; LV. 99 FINALE
           </text>
 
           <path d="M 240 85 L 252 85" className="svg-auracite-stroke" strokeWidth="1.6" markerEnd="url(#rw-arr)" />

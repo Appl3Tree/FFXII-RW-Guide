@@ -106,7 +106,7 @@ export const RANK3_ESPERS: EsperEntry[] = [
     auraciteCost: 3,
     affinity: 20,
     abilities: 'Barracuda Dive (surrounding tail AoE); Tidal Wave (wide forward Water wave)',
-    unlockNote: 'Ring of Pacts Water branch: Sylph → Aquarius → Sahagin → Siren → Cúchulainn → Shiva → Leviathan (3 Auracite; JP opens after M28 / 6-4, Western guides also pair with M58)',
+    unlockNote: 'Ring of Pacts Water branch: Sylph → Aquarius → Sahagin → Siren → Cúchulainn → Shiva → Leviathan (3 Auracite; unlocks after M58 in NA/EU or after M28 in JP)',
     tacticalNote: 'Midlight’s Deep MVP — huge HP/Stamina/Mind and sweeping Tidal Wave; watch out for Lightning foes and Siren Stop.',
   },
   {
@@ -376,7 +376,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     affinity: 14,
     abilities: 'Bite + Flame Breath (frontal cone Fire AoE)',
     unlockNote: 'Ring of Pacts — Fire branch (2 Auracite)',
-    tacticalNote: 'Premier Rank II flying damage dealer; staple alongside Leviathan in Midlight’s Deep F1 and F9.',
+    tacticalNote: 'Strong Rank II flying damage dealer; pairs well with Leviathan on Midlight’s Deep Floors 1 and 9.',
   },
   // Water (3 Rank I + 3 Rank II)
   {
@@ -620,7 +620,7 @@ export const RANK1_AND_2_ESPERS: EsperEntry[] = [
     affinity: 16,
     abilities: 'Cure + area-of-effect party heal',
     unlockNote: 'Ring of Pacts — upper Healing bridge between Balasa (Fire) and Atomos (Earth) (2 Auracite)',
-    tacticalNote: 'Essential on 0-gate endurance floors (Midlight F2 & F9) where tight party formations maximize AoE healing.',
+    tacticalNote: 'Essential on no-gate endurance floors (Midlight’s Deep Floors 2 and 9) where tight party formations maximize AoE healing.',
   },
 ];
 
@@ -630,8 +630,8 @@ export const COMBAT_MECHANICS: { title: string; detail: string }[] = [
     detail: 'Melee beats Ranged, Ranged beats Flying, and Flying beats Melee. Healing units act as a ranged support subclass with no standard weapon attack. The game defines directional type advantage only — always match unit types before chasing elemental bonuses.',
   },
   {
-    title: 'Elemental Pairs & Verified Exceptions',
-    detail: 'General rule: Fire ↔ Water and Lightning ↔ Earth (Non-Elemental and Healing sit outside the cycle). Crucial exceptions: Shivan/Shivar/Shiva are Water units weak to Fire (not Lightning); Ramih and Remora are Lightning units weak to Water (125%); Chaos sits on the Fire branch yet its Flare deals Non-Elemental damage.',
+    title: 'Elemental Weaknesses & Exceptions',
+    detail: 'General cycle: Water beats Fire, Fire beats Earth, Earth beats Lightning, and Lightning beats Water (Non-Elemental and Healing sit outside the cycle). Key exceptions: Shivan, Shivar, and Shiva are Water units weak to Fire (not Lightning); Ramih and Remora are Lightning units weak to Water (125%); Chaos sits on the Fire branch yet its Flare deals Non-Elemental damage.',
   },
   {
     title: 'Summoning Gates (+10 Affinity) & Respawn Rules',

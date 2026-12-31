@@ -52,7 +52,7 @@ export function AchievementsView({
     <div className="space-y-5">
       <div className="rw-card rounded-2xl p-5">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[var(--accent-auracite)]">
-          Filo’s Sky Saloon Mementos &amp; Nintendo DS RetroAchievements Set
+          Filo’s Sky Saloon Mementos &amp; Nintendo DS RetroAchievements
         </p>
         <h1 className="font-display text-xl font-bold text-[var(--ink-primary)]">
           All 14 Sky Saloon Mementos ({doneCount}/14) &amp; RetroAchievements
@@ -60,7 +60,7 @@ export function AchievementsView({
 
         <div id="ra-summary" className="rw-callout-auracite mt-3 rounded-xl p-3.5 text-xs text-[var(--ink-primary)]">
           <p className="font-bold">
-            Nintendo DS RetroAchievements Set #{RETROACHIEVEMENTS_SUMMARY.gameId}:{' '}
+            Nintendo DS RetroAchievements:{' '}
             {RETROACHIEVEMENTS_SUMMARY.totalAchievements} Achievements /{' '}
             {RETROACHIEVEMENTS_SUMMARY.totalPoints} pts ({RETROACHIEVEMENTS_SUMMARY.missableCount}{' '}
             Missable)
@@ -137,7 +137,7 @@ export function AchievementsView({
 
       <section className="rw-card rounded-2xl p-5 text-xs">
         <h2 className="font-display text-base font-bold text-[var(--ink-primary)]">
-          Key RetroAchievements Mastery Highlights (Set #{RETROACHIEVEMENTS_SUMMARY.gameId})
+          Key RetroAchievements Mastery Highlights
         </h2>
         <div className="mt-3 grid gap-2.5 md:grid-cols-2">
           {RETROACHIEVEMENTS_SUMMARY.highlights.map((h) => (

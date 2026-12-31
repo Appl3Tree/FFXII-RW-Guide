@@ -142,7 +142,7 @@ export function EspersView({
                     {e.name}
                   </label>
                   <span className="rw-badge-auracite rounded px-2 py-0.5 font-mono text-[10px] font-bold">
-                    {e.element} · {e.unitType} · Aff {e.affinity}
+                    {e.element} · {e.unitType} · {e.affinity} Affinity
                   </span>
                 </div>
                 <p className="text-[var(--ink-primary)]">
