@@ -54,12 +54,13 @@ export function MissionsView({
       if (onlyMissable && !m.missable) return false;
       if (!q) return true;
       const safeName = resolveSpoilerString(m.name, spoilerSafe).toLowerCase();
+      const safeLocation = resolveSpoilerString(m.location, spoilerSafe).toLowerCase();
       const safeRewards = resolveSpoilerString(m.rewards, spoilerSafe).toLowerCase();
       const safeTip = resolveSpoilerString(m.tip, spoilerSafe).toLowerCase();
       return (
         String(m.number).includes(q) ||
         safeName.includes(q) ||
-        m.location.toLowerCase().includes(q) ||
+        safeLocation.includes(q) ||
         safeRewards.includes(q) ||
         safeTip.includes(q)
       );
