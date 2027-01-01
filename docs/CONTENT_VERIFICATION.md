@@ -107,3 +107,31 @@ From `https://gamefaqs.gamespot.com/ds/935614-final-fantasy-xii-revenant-wings/f
 - **Feolthanos Medi Bahamut spawn threshold:** Most guides cite ~50% HP remaining, while `sparksmf` describes ~60% HP drained. Player-facing copy instructs players to prepare around half HP so the burst window is never missed.
 - **Combat Triangle exact percentage multiplier:** Directional advantage (`Melee > Ranged > Flying > Melee`) is verified; no verified per-matchup multiplier (`1.5× / 0.67×` is not backed by linked evidence) is published on screen.
 - **Sprint Shoes Sky Saloon price (`800` vs `1,600 Gil`):** The FF Wiki and `sparksmf` tables disagree. The checked NA DS menus show `Sold Out`, so the guide does not give an exact price.
+
+---
+
+## 6. T2-07 GameFAQs Deepening — Complete DS Bestiary & 81-Mission Chest/Material Audit
+
+Executed a dedicated second-pass parity audit against all **8 live GameFAQs DS guides** (`https://gamefaqs.gamespot.com/ds/935614-final-fantasy-xii-revenant-wings/faqs`: `sparksmf` `#51537`, `abcd9146` `#48684`, `sephirosuy` `#50961` & `#52237`, `PapillonReel` `#51300` Complete Bestiary, `Cremdogz` `#58221`, `arline6` `#51403`, and `sephirosuy` Ring Map `#4832`), cross-checked against **Almar's Guides ROM-extracted DS lists** (Monsters, Espers, Generic Units, Guests & Bosses, Materials Parts 1–2), **StrategyWiki**, and **Final Fantasy Wiki**:
+
+### 1. Complete Nintendo DS Bestiary Expansion (`34` → `122` Verified Entries, Covering All 125 DS Enemy Definitions)
+- **Preserved all 34 legacy IDs and exact names** for 100% inline walkthrough and deep-link compatibility, remaining lazy-loaded in the `encyclopedia-reference` Vite chunk.
+- **Added 88 verified entries across 3 new filterable categories (`Wild Monster`, `Enemy Yarhi`, `Sky Pirate & Aegyl Leader`) plus Rare Game / Epilogue coverage:**
+  - `21` additional **Wild Monsters** (`Red/Blue/Yellow/Green Flan`, `Zombie`, `Antlion`, `Minotaur`, `Malboro`, `Great Tortoise`, `Arctic/Storm/Rock Wolf`, `Red/Blue/Yellow/Green Wyrm`, `Fire/Ice/Thunder/Earth Drake`, `Vampyr`) alongside updated `Infernal Wolf` (available in both NA/EU and JP Fire regions plus NA/EU Midlight Floor 8).
+  - `9` **Rare Game & Misc** (`Red/Black/Green Chocobo`, `Mom Bomb` [`na-eu`], `Antlion Queen`, `Great Malboro`, `Enkidu`, `Elder Wyrm`, `Mimic`).
+  - `33` **Enemy Yarhi** (`Tiamat` as `Optional Esper Boss` + all `32` Rank I/II Yarhi, preserving verified Fire-weak `Shivan`/`Shivar` and Water-weak `Remora`/`Ramih` elemental exceptions).
+  - `24` **Sky Pirate, Aegyl & Master Job Leaders** (`16` standard Hume/Bangaa/Viera/Moogle/Seeq/Aegyl leader classes + `7` Master Job leaders + `Party Replica Clones` [`na-eu`] on Midlight Floor 5).
+  - `1` **Epilogue Boss** (`Feolthanos (True Form)`, spoiler-redacted as `Ch. 10 Final Duel`).
+- **Explicitly Excluded Absent FFXII PS2 Enemies (Anti-Hallucination Check):** Confirmed `Adrammelech`, `Zeromus`, Judges `Bergan`/`Ghis`/`Gabranth`, generic Archadian Imperial Troopers, `Behemoth`, `Coeurl` (scavenging material only), `Skeleton`, `Ghost`, `Cockatrice`, `Urutan-Yensa`, `Baknamy`, and `Gargoyle` do NOT appear as enemies in *Revenant Wings* DS.
+
+### 2. Full 81-Mission Field Chest, Synthesis Material & Goblin Pouch Cross-Check
+- **Added `STORY_MISSIONS_REF` (`46` entries: `M01`–`M45` + Final Battle `10-3`)** rendered in a dedicated `45 Story Missions + Final (Chests & Nodes)` reference sub-tab inside `MissionsView.tsx` (zero new trackable IDs — 100% Firestore/save compatible) and indexed cleanly in `searchIndex.ts`.
+- **Key Factual Corrections Applied:**
+  - **Material Spelling (`Adamant Ore` → `Adamantite`):** Standardized to exact US DS ROM spelling (`Adamant Grains` / `Adamant Nugget` / `Adamantite`) across `missionsData.ts`, `walkthroughData.ts`, and `synthesisData.ts`, with an automated regression guard in `scripts/audit-data.mjs`.
+  - **M30 (*Never Alone*, Ch. 7-1):** Added omitted one-time southwest story chests **`Blood Sword`** and **`Silver Liquid`** alongside `Soul Powder` (`sparksmf` `#51537` §702).
+  - **M27 (*At Fran's Side*, Ch. 6-3):** Added the missing **East Mimic** (3 Mimics total: west-center, east, and southeast).
+  - **M08–M15 Clear Rewards & Directions:** Added southwest direction for M08 `Silk Robes` plus omitted clear rewards (`Incanter's Pouch` M08, `Silver Earrings` M09, `Argyle Armlet` M10, gil/Auracite on M08–M15).
+  - **M58 (*Serpent's Rage*) Bestiary Sync:** Updated `be-leviathan` in `encyclopediaData.ts` to show frame-verified `Ice Lance` (north) and `Rime Wand` (northwest).
+  - **M76 (*Restoring Honor*):** Standardized location to **`Feol Warren`**, documented the NA/EU (`Fire · Ranged Lv. 55`) vs. JP 2007 (`Flying Lv. 51`) King Bomb delta, and noted `sparksmf`'s reported NA/EU 10% Tomaj shop discount after M76.
+  - **Goblin Pouch & Field Loot Backfill (`M46`–`M81`):** Separated structured `fieldLoot` and `goblinPouch` rows across `SIDE_MISSIONS` and backfilled omitted Goblin Pouch drops on `M46`, `M47`, `M53`, `M57`, `M67`, `M68`, `M70`, `M74`, `M76`, and `M77`.
+  - **Enriched Walkthrough Inline Enemies:** Wired newly added Wild Monsters, Enemy Yarhi, and Master Job leaders into `WALKTHROUGH_STOPS[i].inlineEnemies` (every entry verified against `BESTIARY_ENTRIES` by `audit:data` and `tests/missions.test.ts`).

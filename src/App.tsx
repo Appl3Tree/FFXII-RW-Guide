@@ -473,6 +473,7 @@ export function App() {
       <CommandPalette
         open={searchOpen}
         onClose={handleCloseSearch}
+        editionMode={guide.state.preferences.editionMode}
         spoilerSafe={guide.state.preferences.spoilerSafe}
         onNavigate={handleNavigate}
       />

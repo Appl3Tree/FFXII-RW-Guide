@@ -6,11 +6,12 @@ import {
   searchDocs,
   type SearchDoc,
 } from '../../data/searchIndex';
-import type { NavTabId } from '../../types/guide';
+import type { EditionMode, NavTabId } from '../../types/guide';
 
 interface CommandPaletteProps {
   open: boolean;
   onClose: () => void;
+  editionMode: EditionMode;
   spoilerSafe: boolean;
   onNavigate: (tab: NavTabId, targetId?: string) => void;
 }
@@ -18,6 +19,7 @@ interface CommandPaletteProps {
 export function CommandPalette({
   open,
   onClose,
+  editionMode,
   spoilerSafe,
   onNavigate,
 }: CommandPaletteProps) {
@@ -57,13 +59,13 @@ export function CommandPalette({
     };
   }, [open, extendedDocs.length]);
 
-  const allDocs = useMemo(
-    () =>
+  const allDocs = useMemo(() => {
+    const merged =
       extendedDocs.length > 0
         ? mergeSearchDocs(CORE_SEARCH_DOCS, extendedDocs)
-        : CORE_SEARCH_DOCS,
-    [extendedDocs],
-  );
+        : CORE_SEARCH_DOCS;
+    return merged.filter((doc) => !doc.editionOnly || doc.editionOnly === editionMode);
+  }, [extendedDocs, editionMode]);
 
   const results = useMemo(() => {
     if (!query.trim()) return allDocs.slice(0, 12);

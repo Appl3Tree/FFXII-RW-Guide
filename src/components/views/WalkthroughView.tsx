@@ -26,6 +26,7 @@ const ENEMY_SPOILER_ALIASES: Record<string, string> = {
   Velis: 'Ch. 5 Guest / Yarhi',
   Feolthanos: 'The Mastermind',
   'Feolthanos Exultant': 'Ch. 10 Final Boss',
+  'Feolthanos (True Form)': 'Ch. 10 Final Duel',
   Yiazmat: 'Midlight’s Deep Final Boss',
 };
 
@@ -399,7 +400,8 @@ export function WalkthroughView({
                                   <SpoilerText text={safeName} spoilerSafe={spoilerSafe} />
                                 </span>
                                 <span className="font-mono text-[10px] text-[var(--accent-brass)]">
-                                  {entry.unitAndElement} · Weak: {entry.weakness}
+                                  <SpoilerText text={entry.unitAndElement} spoilerSafe={spoilerSafe} /> · Weak:{' '}
+                                  <SpoilerText text={entry.weakness} spoilerSafe={spoilerSafe} />
                                 </span>
                               </div>
                               <p className="text-[var(--ink-secondary)]">

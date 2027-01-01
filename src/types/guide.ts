@@ -116,9 +116,27 @@ export interface SideMissionEntry {
   location: string;
   prerequisite: string;
   rewards: string;
+  fieldLoot?: string;
+  goblinPouch?: string;
   missable?: boolean;
   cutoffNote?: string;
   tip: string;
+}
+
+export interface StoryMissionRef {
+  id: string;
+  number: number | 'Final';
+  code: string;
+  chapterId: ChapterId;
+  chapterLabel: string;
+  name: string;
+  location: string;
+  fieldChests: string;
+  materialNodes?: string;
+  clearRewards: string;
+  goblinPouch?: string;
+  keyEnemies: string;
+  hasMissableChests: boolean;
 }
 
 export interface MidlightFloorEntry {
@@ -185,11 +203,20 @@ export interface MaterialFarmRoute {
   editionOnly?: 'na-eu';
 }
 
+export type BestiaryCategory =
+  | 'Story Boss'
+  | 'Optional Esper Boss'
+  | 'Midlight Superboss'
+  | 'Key Foe'
+  | 'Wild Monster'
+  | 'Enemy Yarhi'
+  | 'Sky Pirate & Aegyl Leader';
+
 export interface BestiaryEntry {
   id: string;
   name: string;
   spoilerAlias?: string;
-  category: 'Story Boss' | 'Optional Esper Boss' | 'Midlight Superboss' | 'Key Foe';
+  category: BestiaryCategory;
   chapters: string;
   unitAndElement: string;
   weakness: string;

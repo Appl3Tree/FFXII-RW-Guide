@@ -76,7 +76,22 @@ try {
   }
 
   if (mod.SIDE_MISSIONS.length !== 36) errors.push(`Expected 36 Noticeboard missions, got ${mod.SIDE_MISSIONS.length}`);
+  if (mod.STORY_MISSIONS_REF.length !== 46) errors.push(`Expected 46 Story missions (M01-M45 + Final), got ${mod.STORY_MISSIONS_REF.length}`);
   if (mod.MIDLIGHT_FLOORS.length !== 10) errors.push(`Expected 10 Midlight's Deep floors, got ${mod.MIDLIGHT_FLOORS.length}`);
+  if (mod.BESTIARY_ENTRIES.length < 120) errors.push(`Expected >=120 Bestiary entries, got ${mod.BESTIARY_ENTRIES.length}`);
+  const bestiaryIds = new Set();
+  const bestiaryNormNames = new Set();
+  for (const b of mod.BESTIARY_ENTRIES) {
+    if (bestiaryIds.has(b.id)) errors.push(`Duplicate Bestiary ID: ${b.id}`);
+    bestiaryIds.add(b.id);
+    const norm = b.name.trim().toLowerCase();
+    if (bestiaryNormNames.has(norm)) errors.push(`Duplicate Bestiary name: ${b.name}`);
+    bestiaryNormNames.add(norm);
+  }
+  for (const dataFile of walk(path.join(srcDir, 'data'))) {
+    const raw = fs.readFileSync(dataFile, 'utf8');
+    if (/\bAdamant Ore\b/i.test(raw)) errors.push(`Deprecated material spelling "Adamant Ore" (use "Adamantite") in ${dataFile}`);
+  }
   if (mod.PLAYABLE_LEADERS.length !== 9) errors.push(`Expected 9 permanent leaders, got ${mod.PLAYABLE_LEADERS.length}`);
   if (mod.RANK3_ESPERS.length !== 19) errors.push(`Expected 19 Rank III Espers, got ${mod.RANK3_ESPERS.length}`);
   if (mod.RANK3_ESPERS.length + mod.RANK1_AND_2_ESPERS.length !== 51) {

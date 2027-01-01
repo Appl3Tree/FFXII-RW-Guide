@@ -1,7 +1,12 @@
 import type { NavTabId } from '../types/guide';
 import { resolveSpoilerString } from '../lib/spoilerText';
 import { WALKTHROUGH_STOPS } from './walkthroughData';
-import { FREE_BATTLE_SUMMARY, MIDLIGHT_FLOORS, SIDE_MISSIONS } from './missionsData';
+import {
+  FREE_BATTLE_SUMMARY,
+  MIDLIGHT_FLOORS,
+  SIDE_MISSIONS,
+  STORY_MISSIONS_REF,
+} from './missionsData';
 import { PLAYABLE_LEADERS, TEMP_LEADER_NOTE } from './leadersData';
 
 export interface SearchDoc {
@@ -15,6 +20,7 @@ export interface SearchDoc {
   badge: string;
   keywords: string;
   spoilerSafeKeywords?: string;
+  editionOnly?: 'na-eu';
 }
 
 const INLINE_ENEMY_SPOILER_ALIASES: Record<string, string> = {
@@ -22,6 +28,7 @@ const INLINE_ENEMY_SPOILER_ALIASES: Record<string, string> = {
   Velis: 'Ch. 5 Guest / Yarhi',
   Feolthanos: 'The Mastermind',
   'Feolthanos Exultant': 'Ch. 10 Final Boss',
+  'Feolthanos (True Form)': 'Ch. 10 Final Duel',
   Yiazmat: "Midlight's Deep Final Boss",
 };
 
@@ -41,6 +48,7 @@ function createSearchDoc(params: {
   badge: string;
   rawKeywords: string;
   safeKeywordsOverride?: string;
+  editionOnly?: 'na-eu';
 }): SearchDoc {
   const title = resolveSpoilerString(params.rawTitle, false);
   const spoilerSafeTitle = params.safeTitleOverride
@@ -68,6 +76,7 @@ function createSearchDoc(params: {
     badge: params.badge,
     keywords,
     spoilerSafeKeywords: spoilerSafeKeywords !== keywords ? spoilerSafeKeywords : undefined,
+    ...(params.editionOnly ? { editionOnly: params.editionOnly } : {}),
   };
 }
 
@@ -114,6 +123,7 @@ function buildCoreSearchDocs(): SearchDoc[] {
         badge: stop.editionOnly === 'na-eu' ? 'NA/EU' : 'Walkthrough',
         rawKeywords: `${stop.title} ${rawBossName} ${rawEnemies} ${sharedText}`,
         safeKeywordsOverride: `${stop.spoilerTitle ?? stop.title} ${safeBossName} ${safeEnemies} ${sharedText}`,
+        editionOnly: stop.editionOnly,
       }),
     );
   }
@@ -127,7 +137,23 @@ function buildCoreSearchDocs(): SearchDoc[] {
         rawTitle: `Mission ${m.number}: ${m.name}`,
         rawSubtitle: `${m.unlockChapter} · ${m.location}${m.missable ? ' · MISSABLE' : ''}`,
         badge: m.missable ? 'Missable' : 'Mission',
-        rawKeywords: `${m.id} m${m.number} mission ${m.number} ${m.name} ${m.unlockChapter} ${m.location} ${m.prerequisite} ${m.rewards} ${m.cutoffNote ?? ''} ${m.tip}`,
+        rawKeywords: `${m.id} m${m.number} mission ${m.number} ${m.name} ${m.unlockChapter} ${m.location} ${m.prerequisite} ${m.rewards} ${m.fieldLoot ?? ''} ${m.goblinPouch ?? ''} ${m.cutoffNote ?? ''} ${m.tip}`,
+      }),
+    );
+  }
+
+  for (const sm of STORY_MISSIONS_REF) {
+    const label = sm.number === 'Final' ? 'Final Battle' : `Mission ${sm.number}`;
+    const numTag = sm.number === 'Final' ? 'final 10-3' : `m${String(sm.number).padStart(2, '0')} m${sm.number} mission ${sm.number}`;
+    docs.push(
+      createSearchDoc({
+        id: `doc-${sm.id}`,
+        tab: 'missions',
+        targetId: sm.id,
+        rawTitle: `${label} (${sm.code}): ${sm.name}`,
+        rawSubtitle: `${sm.chapterLabel} · ${sm.location}${sm.hasMissableChests ? ' · One-Time Chests' : ''}`,
+        badge: sm.hasMissableChests ? 'Story Chests' : 'Story',
+        rawKeywords: `${sm.id} ${numTag} ${sm.code} ${sm.chapterLabel} ${sm.name} ${sm.location} ${sm.fieldChests} ${sm.materialNodes ?? ''} ${sm.clearRewards} ${sm.goblinPouch ?? ''} ${sm.keyEnemies}`,
       }),
     );
   }
@@ -142,6 +168,7 @@ function buildCoreSearchDocs(): SearchDoc[] {
         rawSubtitle: `NA/EU Bonus Dungeon · ${f.gates}`,
         badge: 'Midlight',
         rawKeywords: `${f.id} floor ${f.floor} midlight deep ${f.objective} ${f.enemySummary} ${f.gates} ${f.strategy} ${f.rewards}`,
+        editionOnly: 'na-eu',
       }),
     );
   }
@@ -283,6 +310,7 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             rawSubtitle: route.bestSource,
             badge: route.editionOnly === 'na-eu' ? 'NA/EU Farm' : 'Farm Route',
             rawKeywords: `${route.id} material farm ${route.materials} ${route.bestSource} ${route.tip}`,
+            editionOnly: route.editionOnly,
           }),
         );
       }
@@ -324,9 +352,15 @@ export function loadExtendedSearchDocs(): Promise<SearchDoc[]> {
             rawTitle: entry.name,
             safeTitleOverride: safeName,
             rawSubtitle: `${entry.category} · ${entry.chapters}`,
-            badge: entry.editionOnly === 'na-eu' ? 'NA/EU Boss' : 'Bestiary',
+            badge:
+              entry.category === 'Midlight Superboss'
+                ? 'NA/EU Boss'
+                : entry.editionOnly === 'na-eu'
+                  ? 'NA/EU Bestiary'
+                  : 'Bestiary',
             rawKeywords: `${entry.id} ${entry.name} ${sharedBestiary}`,
             safeKeywordsOverride: `${safeName} ${sharedBestiary}`,
+            editionOnly: entry.editionOnly,
           }),
         );
       }

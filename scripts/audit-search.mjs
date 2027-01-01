@@ -46,7 +46,7 @@ try {
     if (searchDocs(all, q, 5, false).length === 0) failures.push(`Zero hits for: ${q}`);
   }
 
-  for (const secret of ['Mydia', 'Velis', 'Feolthanos', 'Feolthanos Exultant', 'Yiazmat']) {
+  for (const secret of ['Mydia', 'Velis', 'Feolthanos', 'Feolthanos Exultant', 'Feolthanos (True Form)', 'Yiazmat']) {
     const safeHits = searchDocs(all, secret, 5, true);
     if (safeHits.length > 0) {
       failures.push(`Spoiler leaked under spoilerSafe=true for "${secret}": ${safeHits[0].id}`);

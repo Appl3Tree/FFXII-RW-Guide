@@ -22,7 +22,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Elemental Matchups: Check each enemy’s icon before sending a squad in. Elements follow a four-way cycle: Water beats Fire, Fire beats Earth, Earth beats Lightning, and Lightning beats Water. Remember two key exceptions: Shivan, Shivar, and Shiva are Water but weak to Fire, while Lightning-type Remora and Ramih are weak to Water.',
     ],
     pickups: [],
-    inlineEnemies: ['Ifrit'],
+    inlineEnemies: ['Red Flan', 'Djinn', 'Ifrit'],
     boss: {
       name: 'Ifrit',
       unitType: 'Fire · Melee',
@@ -52,7 +52,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'M06 / 1-4 — Unwelcome Guests (aboard the Derelict): Penelo is not in this fight. Summon a Garchimacera for the three Melee enemies, catch the lone Ranged gunner Gijuk in the lower lane with Vaan and Alraune, then focus Rinok, Bwagi, and Ba’Gamnan with Filo and your flying Espers. Replace fallen Espers at the gate and keep Vaan alive. Name your airship and launch for Zephyr after the clear.',
     ],
     pickups: [],
-    inlineEnemies: ["Ba'Gamnan", 'Bwagi, Gijuk & Rinok'],
+    inlineEnemies: ['Alraune', 'Sylph', 'Garchimacera', "Ba'Gamnan", 'Bwagi, Gijuk & Rinok'],
     boss: {
       name: "Ba'Gamnan",
       unitType: 'Non-Elemental · Melee',
@@ -78,10 +78,10 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary: 'Arrive on Lemurés, recruit flying lancer Llyud, obtain your first Recipe Book (Starter Manual), and unlock the Ring of Pacts and repeatable Free Battles.',
     steps: [
       'M07 / 2-1 — The Winged (Bosco Pampa): Clear the Antlions around Llyud first. Before rescuing his companion, open Gaia Rod (east) and Mythril Vest (northwest) and gather the Cherrywood, bone, hide, and Earth crystal spots — keep these materials for weapon crafting once your ship’s workshop opens in Chapter 4. Finish the rescue to recruit Llyud and earn Sprint Shoes and Starter Manual.',
-      'M08 / 2-2 — Auracite and the Yarhi (Fane of Gucuma Qul): Resupply at the opening gate, then capture the second gate before attacking the last leader. Use Water on the Remoras/Ramihs and Earth on Quetzalcoatls, and watch out for the Venerer’s Immobilize. Open Silk Robes, northern Cherry Staff, and northwest Mythril Blade before the last leader falls, and gather the Fire crystal, eastern Yellow Gemstone, and northeast Mythril spots.',
+      'M08 / 2-2 — Auracite and the Yarhi (Fane of Gucuma Qul): Resupply at the opening gate, then capture the second gate before attacking the last leader. Use Water on the Remoras/Ramihs and Earth on Quetzalcoatls, and watch out for the Venerer’s Immobilize. Open southwest Silk Robes, northern Cherry Staff, and northwest Mythril Blade before the last leader falls, and gather the Fire crystal, eastern Yellow Gemstone, and northeast Mythril spots. Clear rewards: 200 gil, Incanter’s Pouch, and Auracite ×3.',
       'Ring of Pacts (Unlocks after M08): The Ring of Pacts is a radial skill web where you spend Auracite earned from missions to unlock new summonable Espers for your 5-slot Esper Troupe. Unlock White Hare from Sylph or Garchimacera for early healing, then branch into Fire (Alraune → Bomb → Salamander → Djinn) and Lightning (Garchimacera → Quetzalcoatl → Remora). Your first three Rank II pacts upgrade three Troupe slots, and your first Rank III upgrades the rightmost slot (leaving two Rank I, two Rank II, and one Rank III). Rank III Espers can only be summoned from captured gates, so bring a Rank II instead on maps with no gates.',
-      'M09 / 2-3 — Reinforcements (Way to the Auracite): Send a leader onto each colored switch to open its matching barrier. Clear the mage’s escorts, hit yellow for the Alraune and chest detour, then blue and green to reach the chamber. Grab Kilimweave Shirt (south), Mythril Cutter (west), Kenpogi (northwest), and Storm Lance (northeast) before touching the flag. The chamber event dismisses your Espers, so blast Titan with Kytes’s Firaga and let Ba’Gamnan join the fight.',
-      'M10 / 2-4 — ’Neath Darkened Wings (Dais of the Auracite): Leave a defender by your Soul Crystal — as long as it stands, downed leaders automatically revive there. Capture a gate, summon reinforcements, and take the direct path to smash the enemy crystal instead of chasing the packs on the left. Clearing M10 opens optional side missions on the bridge in Chapter 3.',
+      'M09 / 2-3 — Reinforcements (Way to the Auracite): Send a leader onto each colored switch to open its matching barrier. Clear the mage’s escorts, hit yellow for the Alraune and chest detour, then blue and green to reach the chamber. Grab Kilimweave Shirt (south), Mythril Cutter (west), Kenpogi (northwest), and Storm Lance (northeast) before touching the flag. The chamber event dismisses your Espers, so blast Titan with Kytes’s Firaga and let Ba’Gamnan join the fight. Clear rewards: 600 gil, Silver Earrings, and Auracite ×2.',
+      'M10 / 2-4 — ’Neath Darkened Wings (Dais of the Auracite): Leave a defender by your Soul Crystal — as long as it stands, downed leaders automatically revive there. Capture a gate, summon reinforcements, and take the direct path to smash the enemy crystal instead of chasing the packs on the left. Clear rewards: 1,350 gil, Argyle Armlet, and Auracite ×3; clearing M10 opens optional side missions on the bridge in Chapter 3.',
     ],
     pickups: [
       {
@@ -91,7 +91,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'recipe-book',
       },
     ],
-    inlineEnemies: ["Ba'Gamnan"],
+    inlineEnemies: ['Antlion', 'Remora', 'Quetzalcoatl', 'Titan', "Ba'Gamnan"],
     storyModeEssential: true,
   },
   {
@@ -106,11 +106,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     steps: [
       'Noticeboard Missions (Unlocks in Ch. 3): Talk to Tomaj on the Galbana bridge to check his Noticeboard for optional side missions (M46–M81). Clearing all 36 side missions alongside the 45 story missions is required for 100% completion and the Secret Ending. Start with M46–M48: in M46 (no gates), clear the Antlions with flyers and grab Raincloud Raiment from the east chest before wiping the map; in M47, take the first gate, summon, and claim the other gates to cut off the flying Aegyl; in M48 (Way to the Auracite), collect the southeast Storm crystal and northwest/east bone nodes before the final kill.',
       'M49 — The Scofflaw (Dais of the Auracite): Clear M46–48 to reveal it. Take the outer gates while sweeping enemy leaders and their squads, and refill before the final group. Collect the Medallion of Water and 3 Auracite. You can replay the Fane’s Free Battles anytime to stock up on Mythril, Yellow Gemstones, bones, and Storm Shards.',
-      'M11 / 3-1 — Savagery (Kisne Rise): Bring Firaga and Fire Espers for the Goblins and Cactoids. Move from the opening Aegyl to the right gate and guard both rescues, intercepting reinforcements near the start instead of chasing the far leader. All Aegyl must survive. Clearing M11 awards Artificer’s Handbook and opens Tomaj’s equipment shop on the bridge.',
+      'M11 / 3-1 — Savagery (Kisne Rise): Bring Firaga and Fire Espers for the Goblins and Cactoids. Move from the opening Aegyl to the right gate and guard both rescues, intercepting reinforcements near the start instead of chasing the far leader. All Aegyl must survive. Clearing M11 awards 1,300 gil, Artificer’s Handbook, and Auracite ×1, and opens Tomaj’s equipment shop on the bridge.',
       'M12 / 3-2 — Rendezvous Round Back (Fane of Tehp Qul): Vaan goes alone with no Espers. Equip Sprint Shoes and set Sprint as his Gambit before entering. Wait for patrols to pass, remember where the Vanishing archers stood, and hug the edges to grab Mythril Lance (south), Silver Chestplate (middle), and Ochre Gilet (north/northwest) before touching the temple goal.',
-      'M13 / 3-3 — The Crystal’s Cry (Auralith’s Cradle): Take the middle gate, knock out Atomos and the White Mage’s healing, then turn back any attack from the bottom. Refill before pushing left, and pull the enemy leader out of the crowd if escorts keep respawning. Reward: Mythril Staff and 2 Auracite.',
+      'M13 / 3-3 — The Crystal’s Cry (Auralith’s Cradle): Take the middle gate, knock out Atomos and the White Mage’s healing, then turn back any attack from the bottom. Refill before pushing left, and pull the enemy leader out of the crowd if escorts keep respawning. Reward: 1,500 gil, Mythril Staff, and Auracite ×2.',
       'M14 / 3-4 — Judge of Wings: Wait at the opening gate for the Judge to charge instead of meeting her deep in enemy territory. Once Shiva takes over, seize the center gate, bait her squad past it, and reinforce from both gates. Keep Kytes back with Firaga ready and use Fire melee Espers (Djinn/Balasa) rather than Lightning. Shiva’s Ring of Pacts node opens after the win; reach it via Sylph → Aquarius → Sahagin → Siren → Cúchulainn.',
-      'M15 / 3-5 — Backstabbing Bangaa: Ba’Gamnan must deploy here. Esper Fortification unlocks in this fight — tap a blue gate to spend Astral Power (AP) and raise all of your Espers’ levels for the rest of the battle. Pull Bwagi’s squad first and refill before the next leader. Gather Maplewood timber, the west Fire crystal, and east hides before the last leader drops — you can forge Flametongue and Vesper Pole with them once your ship’s weapon workshop opens in Chapter 4.',
+      'M15 / 3-5 — Backstabbing Bangaa: Ba’Gamnan must deploy here. Esper Fortification unlocks in this fight — tap a blue gate to spend Astral Power (AP) and raise all of your Espers’ levels for the rest of the battle. Pull Bwagi’s squad first and refill before the next leader. Gather Maplewood timber, the west Fire crystal, and east hides before the last leader drops — you can forge Flametongue and Vesper Pole with them once your ship’s weapon workshop opens in Chapter 4. Clear rewards: 1,800 gil, Primary Principles, and Auracite ×3.',
     ],
     pickups: [
       {
@@ -156,7 +156,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'esper',
       },
     ],
-    inlineEnemies: ['Judge of Wings', 'Shiva', "Ba'Gamnan"],
+    inlineEnemies: ['Antlion Queen', 'Goblin', 'Cactoid', 'Atomos', 'Tiamat', 'Judge of Wings', 'Shiva', "Ba'Gamnan"],
     inlineShop: {
       shopName: "Tomaj's Shop (Ch. 3 Opening Stock)",
       note: 'Tomaj is your main source for armor and accessories — pick up key defensive accessories early.',
@@ -246,7 +246,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'esper',
       },
     ],
-    inlineEnemies: ['Rikken, Elza & Raz', "Ba'Gamnan", 'Bwagi, Gijuk & Rinok', 'Belias'],
+    inlineEnemies: ['Mimic', 'Sahagin', 'Shivan', 'Lamia', 'Rikken, Elza & Raz', "Ba'Gamnan", 'Bwagi, Gijuk & Rinok', 'Belias'],
     inlineShop: {
       shopName: 'Sky Saloon — Chapter 4 Stock',
       note: 'Tomaj sells equipment. Llyud’s opening tier carries low-grade Mythril, silver, Yellow/Green Gemstones, Cherrywood/Maplewood, bones, hides and elemental Stones. Buy the missing cheap material rather than spending a rare drop just to count a new forge.',
@@ -298,7 +298,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'esper',
       },
     ],
-    inlineEnemies: ['Judge of Wings', 'Velis', 'Odin'],
+    inlineEnemies: ['Rock Wolf', 'Malboro', 'Great Malboro', 'Judge of Wings', 'Velis', 'Odin'],
     boss: {
       name: 'Velis',
       spoilerAlias: 'Ch. 5 Guest / Yarhi (Odin)',
@@ -331,13 +331,13 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     steps: [
       'MISSABLE M53/M55/M59: Finish M53 if still open. In M55 (Underfane of Huin Qul), heal BOTH Aegyl and intercept Ranged attackers ahead of them; save Pyroclasm for the Ninja. In M59 (Tomaj’s Camp), take your first gate, isolate Gyro, then clear the other leaders one by one. Fire punishes Goblin, Cu Sith and Shivan; take the west liquid, east Cedarwood and northeast hides before the last leader. Keep the save until the Ship’s Log confirms every clear.',
       'M54 → M61 (Penelo): After M24, talk to Penelo and gather the Sea Currant in Isshu with Filo alive. There are no gates. Harvest northwest Blue Gemstones, south Water Shards and southeast carapaces before the currant; the reward is Storm Gear and 1 Auracite. Talk to Penelo twice after M54, then chase Aspidochelon at Gugoza Falls. Collect the center/east bone nodes before delivering the killing blow if you want materials. The win gives Earthsabre (Ground, Slow Hit) and 1 Auracite; Goblin Pouch gives Demon Tail or Malboro Vine.',
-      'M60 (Tomaj): Talk after M24 to launch Materialistic in Guguerro Greendeep. Bring Fire for Earth Hounds and Earth Drakes; gather the west bones and east Earth Shard before the southern Precious Ore ends the battle. Return to the Sky Saloon and speak to Tomaj after the renovation; this opens the later M76 chain (in NA/EU the 5% Ch. 6 discount applies automatically via Llyud; in JP M60 triggers it).',
-      'M56 (Cu Sith): Forge different weapon types, not copies (11–12+ in NA/EU, checking up to 14; 14 in JP — reported; not confirmed across all regions), leave the Saloon, and return to Talk. In the Underfane, keep ground-bound Melee away from the Ranged Fire Drakes and push with Water damage. Gather south Volatile Compound, central Fire Shard, and north Massive Bone before touching the objective Everburn. The clear grants Everburn Essentials; save the Everburn for its five Pyro recipes rather than selling it.',
+      'M60 (Tomaj): Talk after M24 to launch Materialistic in Guguerro Greendeep. Bring Fire for Rock Wolves and Earth Drakes; gather the west bones and east Earth Shard before the southern Precious Ore ends the battle. Return to the Sky Saloon and speak to Tomaj after the renovation; this opens the later M76 chain (in NA/EU the 5% Ch. 6 discount applies automatically via Llyud; in JP M60 triggers it).',
+      'M56 (Cu Sith): Forge different weapon types, not copies (12–14 different recipes — 12 reported in some guides, 14 in most NA/EU and JP guides), leave the Saloon, and return to Talk. In the Underfane, keep ground-bound Melee away from the Ranged Fire Drakes and push with Water damage. Gather south Volatile Compound, central Fire Shard, and north Massive Bone before touching the objective Everburn. The clear grants Everburn Essentials; save the Everburn for its five Pyro recipes rather than selling it.',
       'M57 — Otherworldly Beauty (Dais of the Auracite, Underfane of Huin Qul): Penelo is mandatory. Set Raise and Llyud’s Revive, bring Carbuncles and Water Espers to clear Fire escorts. Keep ranged damage behind the rock beyond the southeast gate, bait Ultima with melee, and attack outside Eschaton’s line. Get Healing Armlet and Dance of Rapture. Buy Ultima from Shiva or Ramuh on the Ring after the win.',
       'M58 — Serpent’s Rage (Oghu): Before attacking Leviathan, open the northwest chest for Rime Wand and the north chest for Ice Lance. Gather the south Coral Fragment/Branch/Pearl, lower-middle Storm Shard (up to Storm Gem), and the hide node for Rabbit/Coeurl/Beastlord Pelt. Send Filo or Llyud past the northwest chest to seize the gate by Leviathan. Use Fire against Shivan and Ice Drakes and Lightning flyers against Leviathan. Win Pressurizer and 1 Auracite. The Ring path to Leviathan runs through Shiva or Mateus.',
       'M62 — Rumble in the Jungle (Zwaua Rainwood): Llyud is mandatory. Work around the rainwood with Fire, gathering south silver and east Blue Gemstones; pull Golems away before rushing Fire-weak, Ranged Hashmal with Fire Melee and Jump. Reward: Osseous Torque, 1 Auracite and Fanfare. Buy Hashmal from Titan, then branch to Odin if M24 is clear.',
       'M25 / 6-1 — A Recurring Nuisance (Ymir Qul Range): No resummons; keep healers with your starting force. Use Ground on Yellow Flan and Thunder Drake and Water on the Fire escorts. Open the southeast Prismatic Vest and gather Blue Gemstones south and Water Shards before the last leader. The Armament Almanac clear reward lets you turn Blue Gemstone + Cedarwood + Water Shard into Rime Wand; the prior Gugoza Falls and Oghu nodes cover those ingredients.',
-      'M26 / 6-2 — Terms of Alliance (Heaven’s Vigil): At your opening gate summon a Rank III and extra healers. Use Water to break the Lamia/Balasa line and heal Fran directly before taking the second gate. Keep Fran alive through the final leaders for Blazer Gloves. In M27 / 6-3, escort her up the range; guard against reinforcements from behind. Take the north Orichalcum Ore, center-right Sapphire, east Cedarwood Log and south Water Crystal; skip the center-left and southeast Mimics.',
+      'M26 / 6-2 — Terms of Alliance (Heaven’s Vigil): At your opening gate summon a Rank III and extra healers. Use Water to break the Lamia/Balasa line and heal Fran directly before taking the second gate. Keep Fran alive through the final leaders for Blazer Gloves. In M27 / 6-3, escort her up the range; guard against reinforcements from behind. Take the north Orichalcum Ore, center-right Sapphire, northeast Cedarwood Log, and south Water Crystal; skip the center-left, east, and southeast Mimics.',
       'Last return to the Galbana after M27: save and read the Ship’s Log again. When M53/M55/M59 are marked cleared, enter M28 / 6-4 (Ymir Qul Underground). Capture the right gate, clear Fire-weak Shivars, and draw the Judge’s group back to the gate. Keep Balthier alive, use ranged Lightning on flying Mateus, and replenish before closing on the Judge. Black Garb, Wind Soul and Mateus’s node are your rewards; M29 follows without a board detour.',
     ],
     pickups: [
@@ -428,7 +428,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'esper',
       },
     ],
-    inlineEnemies: ['Ultima', 'Leviathan', 'Hashmal', 'Aspidochelon', 'Mateus', 'Judge of Wings'],
+    inlineEnemies: ['Fire Drake', 'Ice Drake', 'Thunder Drake', 'Earth Drake', 'Ultima', 'Leviathan', 'Hashmal', 'Aspidochelon', 'Mateus', 'Judge of Wings'],
     inlineShop: {
       shopName: 'Llyud’s Material Shop — Chapter 6 Stock',
       note: 'At the Western 5% rate shown below. The expanded tier includes mid-grade Mythril, silver, gems and wood, and improved bones, hides, carapaces, liquid and elemental shards. In JP, check your shop discount after Materialistic.',
@@ -468,7 +468,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Close on Ranged Balthier and Fran with Melee units once the fronts thin. Save Blizzaga/Pyroclasm for the escort pack and heal between pushes. Claim Moon Earrings and 2 Auracite. Chapter 7 starts away from the airship, so do not rely on returning to purchase supplies or recover missed hunts.',
     ],
     pickups: [],
-    inlineEnemies: ["Ba'Gamnan", 'Titan', 'Balthier & Fran'],
+    inlineEnemies: ["Ba'Gamnan", 'Titan', 'Sagittarius', 'Balthier & Fran'],
     boss: {
       name: 'Balthier & Fran',
       unitType: 'Ranged Leaders (+ Ba’Gamnan & Titan flank)',
@@ -492,7 +492,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     missionRange: 'M30–33',
     summary: 'Survive Lesrekta without Sky Saloon shopping (M30–32), claim Recipe Book #7 and Vaan’s signature sword Anastasia, and permanently recruit Balthier and Fran before M33.',
     steps: [
-      'At the End of Dreams, speak to Llyud, approach Balthier and Fran, then approach the Alraune to return to the map. M30 / 7-1 — Never Alone (Neverwood): All allies must live. Open Wizard’s Robes (east), Maduin Gear (north), Auracite (southeast) and Soul Powder (south side), and gather Adamant metal, Red Gemstones and Viscid Fluid before beating the Great Malboro that appears after the first enemies. Save Pyroclasm for the last pack; the reward includes Medallion of Fire.',
+      'At the End of Dreams, speak to Llyud, approach Balthier and Fran, then approach the Alraune to return to the map. M30 / 7-1 — Never Alone (Neverwood): All allies must live. Open Wizard’s Robes (east), Maduin Gear (north), Auracite (southeast), and the southwest treasure group (Silver Liquid, Blood Sword, and Soul Powder), and gather the northeast Durable Metal node (Adamantite), west Red Gemstones, and south Aqueous Fluid before beating the Great Malboro that appears after the first enemies. Save Pyroclasm for the last pack; the reward includes Medallion of Fire.',
       'M31 / 7-2 — Reminiscence (Neverwood): Examine the flowers to open paths; use Kytes to clear enemies before stepping through. The south chest holds Connoisseur’s Guide, NOT an automatic clear reward. Get Violet Gilet and the Fire Crystal/Lava Wand chest, plus Oakwood, Grim Dust and scale nodes, before the second red flower/yellow barrier and before talking to Vaan. Pole of Blessings and Power Vest come from the clear.',
       'M32 / 7-3 — Where the Heart Lies (Illusion’s Home): Return through the End of Dreams first. Secure the early gate, hold off southern Raidens and defeat one escort group at a time. Once [[SPOILER:Ch. 5 Guest / Yarhi|Velis]] enters, use Flying pressure and the saved Quickening; keep healers out of his area swing. Anastasia is the story reward (80 ATK, 40 M.ATK, Attack Speed 60, Speed +15). Only NA/EU can power it up later.',
       'M33 / 7-4 — Aegyl Uprising (aboard the Galbana): Set Balthier and Fran’s Gambits before talking to Balthier to start. Deploy ranged damage (Shiva, Lamia, Balthier/Fran/Kytes) against the all-Flying opposition; post a guard at the crystal for strays. Win Rogue’s Boots. With the Galbana back, use Balthier for focused ranged fire and Fran for Sleep Arrow/Dispelga; check the Saloon for M63/M64 before departing for Ivalice.',
@@ -511,7 +511,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'weapon',
       },
     ],
-    inlineEnemies: ['Velis'],
+    inlineEnemies: ['Great Malboro', 'Raiden', 'Sky Warrior (Aegyl)', 'Velis'],
     boss: {
       name: 'Velis',
       spoilerAlias: 'Ch. 5 Guest / Yarhi',
@@ -551,7 +551,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'M36 / 8-2B — Ye Who Rest (Paramina Rift): Basch is mandatory. Seal the gates as you sweep counterclockwise to stop Zombie/Vampyr replacements; Penelo’s Holy and bombing clustered Zombies work well. Win Silk Coat and Winged Helm. The Paramina Summoning Melee has the Grim Dust node for Soul Powder.',
       'M37 / 8-2C — Last Will and Testament (Glabados Ruins; also called 8-4 in sequential guides): No Espers. Bring Penelo, Kytes and a Melee tank. Use the side Ancient Devices one at a time to open the barriers, clear the spawned pack and heal before the next switch. Kill Bombs from range before they Self-Destruct near the Ifrit fight. At the last barrier, hold Elder Wyrm with Vaan/Basch while Penelo heals. Win Black Mask, then leave the bridge to reveal Roda Volcano.',
       'M38 — Fighting Back Tears (Roda Volcano): Bring Water and take the gate early, then clear the uphill Fire spawns with Blizzaga. Open Adamant Vest (south), Soul Powder (west) and Oakwood Log (north side) before touching the summit goal.',
-      'M39 — Wayward Soul (Feol Warren): Seize the north gate, thin Chaos’s Fire escorts with Water, and heal before finishing him with ranged Water damage. In the next phase, open the north Carmagnole and northwest Adamant Ore/Save the Queen chests before victory. Send flyers over the northern cliff to [[SPOILER:The Judge of Wings|Mydia]]; cycle Bomb Self-Destruct from the gate while the leaders stay back. Clear for Rubber Suit and Nature’s Wrath. Reach Chaos from Ifrit, Shemhazai from Tiamat, and Exodus from Titan once their missions are cleared.',
+      'M39 — Wayward Soul (Feol Warren): Seize the north gate, thin Chaos’s Fire escorts with Water, and heal before finishing him with ranged Water damage. In the next phase, open the north Carmagnole and northwest Adamantite/Save the Queen chests before victory. Send flyers over the northern cliff to [[SPOILER:The Judge of Wings|Mydia]]; cycle Bomb Self-Destruct from the gate while the leaders stay back. Clear for Rubber Suit and Nature’s Wrath. Reach Chaos from Ifrit, Shemhazai from Tiamat, and Exodus from Titan once their missions are cleared.',
     ],
     pickups: [
       {
@@ -621,7 +621,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'esper',
       },
     ],
-    inlineEnemies: ['Shemhazai', 'Exodus', 'Chaos', 'Mydia'],
+    inlineEnemies: ['Zombie', 'Vampyr', 'Elder Wyrm', 'Bomb', 'Tiamat', 'Shemhazai', 'Exodus', 'Chaos', 'Mydia'],
     inlineShop: {
       shopName: 'Sky Saloon — Chapter 8 Stock',
       note: 'Tomaj’s new equipment prices below are before discounts. Llyud’s 10%-priced Western tier adds Orichalcum Ore, Adamant Grains, Damascus Steel, Scarletite, Sapphire, Opal, Cedarwood, Oakwood Chips, carapaces, scales and Bomb Cinder. Farm the rare grades instead of buying the expensive lower-grade parts for your best forges.',
@@ -668,7 +668,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'M72 — Dalmascan Treasure: Clear M65, reach the edition’s forge target and talk to Cu Sith after re-entering the Saloon. Use Fire on Cactoids, Ground on Sagittarius and Water on Wyverns. Pick up the north Storm Shard and Glittering Dust, west Massive Bone, and southern Moonstone/Opal/Diamond node before the treasure objective ends the map. Win Forbidden Grimoire and Wizard’s Satchel.',
       'M73 — Just for Penelo: Clear M64, then speak to Penelo twice. Take the back way past the Lv. 99 Golems; do not fight them. Use Ground on Quetzalcoatls while a fast leader rushes the Starfruit tree ahead of new spawns from the south. Win Hammer of Lightning and Rune Armlet; bring Goblin Pouch for a chance at Dragon Whisker.',
       'M74 — Dance of the Dead: Basch is mandatory. Use Holy/Ultima against the undead, Fire on Ice Drakes, and capture a gate to replace losses. Hit Ranged Zalera with Melee once the spawns thin; spread out for Holyja. Win Volcano, Maximillian and Apocalypse Shield. Buy Zalera from Chaos or Exodus on the Ring, opening Zodiark’s spur for later.',
-      'M75/M76: Fight M75 at Roda Volcano; guard your crystal against flyers while Water units and a flanking squad destroy theirs for Forged by Fire. After M60’s renovation and M39, talk to Tomaj for M76 at the volcano/Feol Warren. King Bomb is Fire/Ranged, not Flying; clear Self-Destructing Bombs from range, save Shellga and attack with Water Melee and Blizzaga. Harvest west Adamant ore, the Fire Shard node and north Bomb Crank-line liquid before the kill. Win 24,000 base gil, Tempered in Ice, Garnet Ring and 1 Auracite.',
+      'M75/M76: Fight M75 at Roda Volcano; guard your crystal against flyers while Water units and a flanking squad destroy theirs for Forged by Fire. After M60’s renovation and M39, talk to Tomaj for M76 at Feol Warren. King Bomb is Fire/Ranged (Lv. 55 in NA/EU; Flying Lv. 51 in JP); clear Self-Destructing Bombs from range, save Shellga, and attack with Water Melee and Blizzaga. Harvest the west Adamantite node, north Fire Gem node, and north Bomb Crank-line liquid before the kill. Win 24,000 base gil, Tempered in Ice, Garnet Ring, and 1 Auracite.',
       'M77 — Darkening Clouds Gather (Oghu): Ashe is mandatory. Send a flyer to the northeast Corsair’s Frock and east Cleric’s Robes before Famfrit approaches; mine the coral and Water Shard nodes en route. Use Lightning Melee and Shellga, Fire on the Arctic Wolves, and spread out for Tsunami. Win Formalhaut, Glimmering Robes, 1 Auracite and Empyrean’s Edict. Pay 3 Auracite for Famfrit from Leviathan.',
       'M40 / 9-1 — Winged Warriors (Gates of Shattered Time): Four consecutive waves. New waves reset your Esper roster to its opening count and remove your Rank III, so heal and resummon at each restart. Ground Ranged units handle the flying Lightning troops. Take Dragon Bracers, then use the Gates’ Summoning Melee for repeatable Everburn and a Goblin Pouch chance at Zodiac Ore/Diamond.',
       'M41 / 9-2 — Creator of Darkness: Hold both starting gates, draw Belias out and take the middle gate before the next summon arrives. Run Water into Belias, Lightning into Mateus, and Water into Chaos. Restock between summons, lure escorts separately and then advance on [[SPOILER:The Mastermind|Feolthanos]] for Carabineer Mail.',
@@ -780,6 +780,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Zalera',
       'King Bomb',
       'Famfrit',
+      'Carbuncle',
       'Feolthanos',
       'Belias',
       'Mateus',
@@ -894,7 +895,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         category: 'free-battle',
       },
     ],
-    inlineEnemies: ['Titan', 'Ramuh', 'Shiva', 'Ifrit', 'Bahamut', 'Zodiark', 'Gilgamesh & Enkidu'],
+    inlineEnemies: ['Tonberry', 'Titan', 'Ramuh', 'Shiva', 'Ifrit', 'Bahamut', 'Zodiark', 'Enkidu', 'Gilgamesh & Enkidu'],
     boss: {
       name: 'Zodiark',
       unitType: 'Non-Elemental · Ranged (Lv. 95 in M80)',
@@ -950,7 +951,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         editionOnly: 'na-eu',
       },
     ],
-    inlineEnemies: ['Great Malboro & Mom Bomb', 'Bahamut', 'Trickster', 'Infernal Wolf', 'Yiazmat'],
+    inlineEnemies: ['Berserker', 'Great Malboro & Mom Bomb', 'War-Chief', 'Party Replica Clones', 'Bahamut', 'Red Chocobo', 'Black Chocobo', 'Green Chocobo', 'Trickster', 'Infernal Wolf', 'Yiazmat'],
     boss: {
       name: 'Yiazmat',
       spoilerAlias: "Midlight's Deep Final Boss",
@@ -992,7 +993,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Final duel: Engage with Vaan briefly; once the allies arrive, get him clear of the boss’s reach and use Steal Power/Speed when safe. Vaan must survive. Watch past the normal ending for the 81/81 scene; no Medallion decoration, Ring completion or bonus-dungeon clear substitutes for the 81 numbered clears.',
     ],
     pickups: [],
-    inlineEnemies: ['Feolthanos Exultant', 'Wing Wraith', 'Bahamut'],
+    inlineEnemies: ['Diabolos', 'Tonberry', 'Feolthanos Exultant', 'Wing Wraith', 'Bahamut', 'Feolthanos (True Form)'],
     boss: {
       name: 'Feolthanos Exultant',
       spoilerAlias: 'Ch. 10 Final Boss',

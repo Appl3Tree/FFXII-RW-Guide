@@ -103,7 +103,7 @@ export const RECIPE_BOOKS: RecipeBookEntry[] = [
     id: 'rb-15',
     name: 'Everburn Essentials',
     recipeCount: 5,
-    acquisition: 'Mission 56: Stroke of Luck (Ch. 6 Noticeboard, Underfane of Huin Qul — 11–12+ distinct Cu Sith forges in NA/EU; 14 in JP)',
+    acquisition: 'Mission 56: Stroke of Luck (Ch. 6 Noticeboard, Underfane of Huin Qul — 12–14 distinct Cu Sith forges; 12 reported in some guides, 14 in most NA/EU and JP guides)',
     notableForges: 'Pyroblade (Vaan: Everburn+Braided Twine+Fire Shard), Pyroscepter (Penelo: Everburn+Smooth Wood×2), Pyrowand (Kytes: Everburn+Solid Carapace+Fire Shard), Pyroglide (Filo: Everburn+Lustrous Metal+Fire Shard), Pyrolance (Llyud: Everburn+Smooth Wood+Fire Shard)',
   },
 ];
@@ -129,7 +129,7 @@ export const TOP_FORGE_RECIPES: TopForgeRecipe[] = [
     leader: 'Vaan',
     weapon: 'Laevateinn (or Coral Blade / Rudra Talwar / Stoneblade)',
     book: 'Forged by Fire',
-    highIngredients: 'Adamant Ore + Bomb Crank + Fire Gem',
+    highIngredients: 'Adamantite + Bomb Crank + Fire Gem',
     statsNote: '9-pt High-grade adds +20 ATK / +20 M.ATK (90/45 → 110/65) plus ×6.0 Q&A stat bonuses — outperforms fixed Ultima Weapon before Midlight Anastasia upgrades.',
   },
   {
@@ -161,7 +161,7 @@ export const TOP_FORGE_RECIPES: TopForgeRecipe[] = [
     leader: 'Llyud',
     weapon: 'Holy Lance (or Luin / Buluc Chabtan)',
     book: 'Forbidden Grimoire / Hammer of Lightning / Anvil of Earth',
-    highIngredients: 'Holy Lance: Adamant Ore + Sundust + Sundust · Luin: Pure Gold + Wyrm Bone + Storm Gem · Buluc Chabtan: Oakwood Log + Dragon Whisker + Earth Gem',
+    highIngredients: 'Holy Lance: Adamantite + Sundust + Sundust · Luin: Pure Gold + Wyrm Bone + Storm Gem · Buluc Chabtan: Oakwood Log + Dragon Whisker + Earth Gem',
     statsNote: 'High-grade Holy Lance shreds undead & neutral foes at 110/65; complements M79’s Fire spread-damage Gungnir.',
   },
   {
@@ -170,7 +170,7 @@ export const TOP_FORGE_RECIPES: TopForgeRecipe[] = [
     weapon: 'Polaris (or Regulus)',
     book: 'Forbidden Grimoire / Anvil of Earth',
     highIngredients: 'Polaris: Zodiac Ore + Dragon Whisker + Demon Drink · Regulus: Pure Gold + Ruby + Earth Gem',
-    statsNote: 'High-grade Polaris/Regulus hits 110/65 for non-Water matchups where M77’s Formalhaut (Fomalhaut) faces Water resistance.',
+    statsNote: 'High-grade Polaris/Regulus hits 110/65 for non-Water matchups where M77’s Formalhaut faces Water resistance.',
   },
   {
     id: 'forge-fran-raijoudou',
@@ -193,7 +193,7 @@ export const TOP_FORGE_RECIPES: TopForgeRecipe[] = [
     leader: 'Basch',
     weapon: 'Save the Queen (or Tyrfing / Galatyn)',
     book: 'Forbidden Grimoire / Hammer of Lightning / Tempered in Ice',
-    highIngredients: 'Save the Queen: Adamant Ore ×3 · Tyrfing: Zodiac Ore + Wyvern Wing + Storm Gem · Galatyn: Diamond + Pearl + Water Gem',
+    highIngredients: 'Save the Queen: Adamantite ×3 · Tyrfing: Zodiac Ore + Wyvern Wing + Storm Gem · Galatyn: Diamond + Pearl + Water Gem',
     statsNote: 'Cu Sith forges WEAPONS ONLY (never armor/accessories). 9-pt Save the Queen hits 110/65 alongside M79’s wide-radius Excalibur.',
   },
 ];
@@ -226,9 +226,9 @@ export const MATERIAL_FARM_ROUTES: MaterialFarmRoute[] = [
   },
   {
     id: 'mat-adamant-scales-drink',
-    materials: 'Adamant Ore, Emperor Scales & Demon Drink',
+    materials: 'Adamantite, Emperor Scales & Demon Drink',
     bestSource: 'Feol Warren Free Battle Melees & Ch. 7–8 / M75–M76 scavenging nodes',
-    tip: 'Repeatable Feol Warren Summoning & Monster Melees paired with Goblin Pouch steadily supply Adamant Ore for Save the Queen and Laevateinn.',
+    tip: 'Repeatable Feol Warren Summoning & Monster Melees paired with Goblin Pouch steadily supply Adamantite for Save the Queen and Laevateinn.',
   },
   {
     id: 'mat-ruby-earth-gem',
